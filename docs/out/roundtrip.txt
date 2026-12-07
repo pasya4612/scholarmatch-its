@@ -1,0 +1,3 @@
+node: {'Scholarship': 17, 'Provider': 15, 'Requirement': 97, 'Atomic': 83, 'Disjunctive': 3, 'Document': 11, 'Source': 2, 'Attribute': 30, 'Region': 12, 'AcademicUnit': 17}
+relasi: {'ALTERNATIVE': 12, 'EXCLUSIVE_WITH': 1, 'HAS_REQUIREMENT': 85, 'ON_ATTRIBUTE': 83, 'PART_OF': 27, 'PROVIDED_BY': 17, 'REFERS_TO': 17, 'SOURCED_FROM': 98}
+ROUND-TRIP OK: 418 klausa fakta identik (urutan klausa tidak berpengaruh)

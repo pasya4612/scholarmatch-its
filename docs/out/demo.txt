@@ -1,0 +1,188 @@
+== s1: Layak untuk sebagian beasiswa ==
+Profil: [tanggal_evaluasi=date(2026,12,7),semester=4,ipk=3.4,departemen=teknik_informatika,aktif_organisasi=true,beasiswa_aktif=[]]
+
+LAYAK (1): [djarum_plus]
+BELUM DAPAT DIPUTUSKAN (8): [bi_reguler,kjmu,pemuda_tangguh,tuntas_kaltim,tuntas_kutim,bakti_erlangga,brin_talenta,ikoma_ukt]
+TIDAK LAYAK (8): [bi_unggulan,bakti_bca,zte,cendekia_baznas,jurgen_dormann,synergy,kip_kuliah,kipk_living_cost]
+
+== s2: Syarat departemen ==
+Profil: [tanggal_evaluasi=date(2026,12,7),semester=5,ipk=3.3,departemen=teknik_informatika,beasiswa_aktif=[]]
+
+LAYAK (1): [cendekia_baznas]
+BELUM DAPAT DIPUTUSKAN (7): [bi_reguler,pemuda_tangguh,tuntas_kaltim,tuntas_kutim,bakti_erlangga,brin_talenta,ikoma_ukt]
+TIDAK LAYAK (9): [djarum_plus,bi_unggulan,bakti_bca,zte,jurgen_dormann,synergy,kjmu,kip_kuliah,kipk_living_cost]
+
+== s3_proposal: Data belum tersedia (persis seperti proposal) ==
+Profil: [tanggal_evaluasi=date(2026,12,7),semester=4]
+
+BELUM DAPAT DIPUTUSKAN (14): [djarum_plus,bi_reguler,bi_unggulan,zte,jurgen_dormann,synergy,kjmu,pemuda_tangguh,tuntas_kaltim,tuntas_kutim,bakti_erlangga,brin_talenta,kipk_living_cost,ikoma_ukt]
+TIDAK LAYAK (3): [bakti_bca,cendekia_baznas,kip_kuliah]
+
+== s3: Data belum tersedia (hanya IPK yang kosong) ==
+Profil: [tanggal_evaluasi=date(2026,12,7),semester=4,aktif_organisasi=true,beasiswa_aktif=[]]
+
+BELUM DAPAT DIPUTUSKAN (13): [djarum_plus,bi_reguler,bi_unggulan,zte,jurgen_dormann,synergy,kjmu,pemuda_tangguh,tuntas_kaltim,tuntas_kutim,bakti_erlangga,brin_talenta,ikoma_ukt]
+TIDAK LAYAK (4): [bakti_bca,cendekia_baznas,kip_kuliah,kipk_living_cost]
+
+== s4: Konflik antarbeasiswa ==
+Profil: [tanggal_evaluasi=date(2026,12,7),semester=4,ipk=3.2,aktif_organisasi=true,beasiswa_aktif=[kip_kuliah]]
+
+BELUM DAPAT DIPUTUSKAN (1): [kipk_living_cost]
+TIDAK LAYAK (16): [djarum_plus,bi_reguler,bi_unggulan,bakti_bca,zte,cendekia_baznas,jurgen_dormann,synergy,kjmu,pemuda_tangguh,tuntas_kaltim,tuntas_kutim,bakti_erlangga,brin_talenta,kip_kuliah,ikoma_ukt]
+
+== s5: Hierarki wilayah/departemen dan usia turunan ==
+Profil: [tanggal_evaluasi=date(2026,12,7),semester=3,ipk=3.3,departemen=teknik_elektro,domisili=kab_kutai_timur,tanggal_lahir=date(2005,3,10),wni=true,status_menikah=belum,status_bekerja=false,aktif_organisasi=true,sertifikat_akademik=true,beasiswa_aktif=[]]
+
+LAYAK (4): [bakti_bca,synergy,tuntas_kaltim,tuntas_kutim]
+BELUM DAPAT DIPUTUSKAN (5): [bi_reguler,zte,bakti_erlangga,brin_talenta,ikoma_ukt]
+TIDAK LAYAK (8): [djarum_plus,bi_unggulan,cendekia_baznas,jurgen_dormann,kjmu,pemuda_tangguh,kip_kuliah,kipk_living_cost]
+
+-- s1 / djarum_plus --
+Djarum Beasiswa Plus
+  Status: LAYAK
+  [terpenuhi] DBP-01 Mahasiswa aktif S1/D4 — jenjang = s1  {S01,S02}
+  [terpenuhi] DBP-02 Sedang menempuh semester IV — semester = 4  {S01,S02}
+  [terpenuhi] DBP-03 IPK minimal 3,00 pada semester III dan dipertahankan hingga akhir semester IV — ipk = 3.4  {S01,S02}
+  [terpenuhi] DBP-04 Aktif berorganisasi di dalam atau di luar kampus — aktif_organisasi = ya  {S01,S02}
+  [terpenuhi] DBP-05 Tidak sedang menerima beasiswa dari pihak lain — beasiswa_aktif = []  {S01}
+
+-- s1 / bi_unggulan --
+Beasiswa Bank Indonesia Unggulan
+  Status: TIDAK LAYAK
+  [terpenuhi] BIU-01 Mahasiswa aktif S1 ITS — jenjang = s1  {S01}
+  [GAGAL] BIU-03 IPK minimal 3,50 — ipk = 3.4  {S01}
+  [tidak diketahui] BIU-04 Usia maksimal 23 tahun — usia = (belum diisi)  {S01}
+  [terpenuhi] BIU-09 Tidak sedang menerima beasiswa lain — beasiswa_aktif = []  {S01}
+  [tidak diketahui] BIU-ENG Memenuhi salah satu: itp / ibt / cbt / ielts  {S01}
+      cabang itp: tidak diketahui
+        [tidak diketahui] TOEFL minimal 500 (atau setara) — toefl_itp = (belum diisi)
+      cabang ibt: tidak diketahui
+        [tidak diketahui] atau TOEFL iBT minimal 61 — toefl_ibt = (belum diisi)
+      cabang cbt: tidak diketahui
+        [tidak diketahui] atau TOEFL CBT minimal 173 — toefl_cbt = (belum diisi)
+      cabang ielts: tidak diketahui
+        [tidak diketahui] atau IELTS minimal 6,0 — ielts = (belum diisi)
+  (prioritas, tidak memengaruhi status) Diutamakan mahasiswa semester 4: terpenuhi
+
+-- s1 / bi_reguler --
+Beasiswa Bank Indonesia Reguler
+  Status: BELUM DAPAT DIPUTUSKAN
+  [terpenuhi] BIR-01 Mahasiswa aktif S1 ITS — jenjang = s1  {S01}
+  [tidak diketahui] BIR-03 Telah menyelesaikan lebih dari 40 SKS — sks = (belum diisi)  {S01}
+  [terpenuhi] BIR-04 IPK minimal 3,00 — ipk = 3.4  {S01}
+  [tidak diketahui] BIR-05 Usia maksimal 23 tahun — usia = (belum diisi)  {S01}
+  [terpenuhi] BIR-07 Tidak sedang menerima beasiswa lain — beasiswa_aktif = []  {S01}
+  (prioritas, tidak memengaruhi status) Diutamakan mahasiswa semester 4: terpenuhi
+  (prioritas, tidak memengaruhi status) Diutamakan berasal dari keluarga prasejahtera (SKTM): tidak diketahui
+  Data yang perlu dilengkapi: [sks,tanggal_lahir]
+
+-- s2 / cendekia_baznas --
+Beasiswa Cendekia BAZNAS
+  Status: LAYAK
+  [terpenuhi] BCB-01 Sedang menempuh semester 5 saat mendaftar — semester = 5  {S01}
+  [terpenuhi] BCB-02 IPK minimal 3,00 — ipk = 3.3  {S01}
+  [terpenuhi] BCB-03 Tidak sedang menerima beasiswa lain — beasiswa_aktif = []  {S01}
+
+-- s2 / zte --
+Beasiswa ZTE Indonesia
+  Status: TIDAK LAYAK
+  [GAGAL] ZTE-01 Mahasiswa Teknik Telekomunikasi / Teknik Elektro / Sistem Informasi — departemen = teknik_informatika  {S01}
+  [terpenuhi] ZTE-02 IPK minimal 3,25 — ipk = 3.3  {S01}
+  [tidak diketahui] ZTE-03 Tidak ada nilai di bawah B — nilai_terendah = (belum diisi)  {S01}
+  [terpenuhi] ZTE-04 Tidak sedang menerima beasiswa lain — beasiswa_aktif = []  {S01}
+
+-- s3_proposal / djarum_plus --
+Djarum Beasiswa Plus
+  Status: BELUM DAPAT DIPUTUSKAN
+  [terpenuhi] DBP-01 Mahasiswa aktif S1/D4 — jenjang = s1  {S01,S02}
+  [terpenuhi] DBP-02 Sedang menempuh semester IV — semester = 4  {S01,S02}
+  [tidak diketahui] DBP-03 IPK minimal 3,00 pada semester III dan dipertahankan hingga akhir semester IV — ipk = (belum diisi)  {S01,S02}
+  [tidak diketahui] DBP-04 Aktif berorganisasi di dalam atau di luar kampus — aktif_organisasi = (belum diisi)  {S01,S02}
+  [tidak diketahui] DBP-05 Tidak sedang menerima beasiswa dari pihak lain — beasiswa_aktif = (belum diisi)  {S01}
+  Data yang perlu dilengkapi: [aktif_organisasi,beasiswa_aktif,ipk]
+
+-- s3 / djarum_plus --
+Djarum Beasiswa Plus
+  Status: BELUM DAPAT DIPUTUSKAN
+  [terpenuhi] DBP-01 Mahasiswa aktif S1/D4 — jenjang = s1  {S01,S02}
+  [terpenuhi] DBP-02 Sedang menempuh semester IV — semester = 4  {S01,S02}
+  [tidak diketahui] DBP-03 IPK minimal 3,00 pada semester III dan dipertahankan hingga akhir semester IV — ipk = (belum diisi)  {S01,S02}
+  [terpenuhi] DBP-04 Aktif berorganisasi di dalam atau di luar kampus — aktif_organisasi = ya  {S01,S02}
+  [terpenuhi] DBP-05 Tidak sedang menerima beasiswa dari pihak lain — beasiswa_aktif = []  {S01}
+  Data yang perlu dilengkapi: [ipk]
+
+-- s4 / djarum_plus --
+Djarum Beasiswa Plus
+  Status: TIDAK LAYAK
+  [terpenuhi] DBP-01 Mahasiswa aktif S1/D4 — jenjang = s1  {S01,S02}
+  [terpenuhi] DBP-02 Sedang menempuh semester IV — semester = 4  {S01,S02}
+  [terpenuhi] DBP-03 IPK minimal 3,00 pada semester III dan dipertahankan hingga akhir semester IV — ipk = 3.2  {S01,S02}
+  [terpenuhi] DBP-04 Aktif berorganisasi di dalam atau di luar kampus — aktif_organisasi = ya  {S01,S02}
+  [GAGAL] DBP-05 Tidak sedang menerima beasiswa dari pihak lain — beasiswa_aktif = [kip_kuliah]  {S01}
+
+-- s4 / pemuda_tangguh --
+Beasiswa Pemuda Tangguh Surabaya
+  Status: TIDAK LAYAK
+  [GAGAL] Tidak menerima beasiswa yang eksklusif dengan pemuda_tangguh (bentrok: kip_kuliah)
+  [tidak diketahui] PTS-01 Memiliki KTP Surabaya — domisili = (belum diisi)  {S01}
+  [terpenuhi] PTS-02 Mahasiswa PTN — jenis_pt = ptn  {S01}
+  (prioritas, tidak memengaruhi status) Diutamakan mahasiswa dengan keterbatasan ekonomi: tidak diketahui
+
+-- s4 / kjmu --
+Kartu Jakarta Mahasiswa Unggul (KJMU)
+  Status: TIDAK LAYAK
+  [tidak diketahui] KJM-01 Berdomisili di DKI Jakarta (KTP dan KK DKI) — domisili = (belum diisi)  {S01}
+  [tidak diketahui] KJM-02 Terdaftar di DTKS atau DTKS daerah — terdaftar_dtks = (belum diisi)  {S01}
+  [GAGAL] KJM-03 Tidak menerima bantuan pendidikan lain dari APBN/APBD — beasiswa_aktif = [kip_kuliah]  {S01}
+  [tidak diketahui] KJM-04 Lulus SMA paling lama 3 tahun sebelumnya — tahun_lulus_sma = (belum diisi)  {S01}
+  [terpenuhi] KJM-05 Mahasiswa on-going maksimal semester 4 — semester = 4  {S01}
+  [terpenuhi] KJM-06 Diterima di PTN jalur reguler — jenis_pt = ptn  {S01}
+
+-- s5 / bakti_bca --
+Beasiswa Bakti BCA
+  Status: LAYAK
+  [terpenuhi] BCA-01 Warga negara Indonesia — wni = ya  {S01}
+  [terpenuhi] BCA-02 Belum menikah — status_menikah = belum  {S01}
+  [terpenuhi] BCA-03 Masih berusia 21 tahun per 31 Desember 2025 — usia per 2025-12-31 = 20  {S01}
+  [terpenuhi] BCA-04 Mahasiswa S1 non-vokasi — jenjang = s1  {S01}
+  [terpenuhi] BCA-05 Kuliah di perguruan tinggi negeri — jenis_pt = ptn  {S01}
+  [terpenuhi] BCA-06 Sedang menempuh semester 3 — semester = 3  {S01}
+  [terpenuhi] BCA-07 Tidak sedang menerima beasiswa lain — beasiswa_aktif = []  {S01}
+  [terpenuhi] BCA-08 Tidak bekerja penuh waktu dan tidak terikat ikatan dinas — status_bekerja = tidak  {S01}
+  [terpenuhi] BCA-KAT Memenuhi salah satu: finansial / akademik / non_akademik  {S01}
+      cabang finansial: tidak diketahui
+        [terpenuhi] Kategori Bantuan Finansial: IPK minimal 3,00 — ipk = 3.3
+        [tidak diketahui] Kategori Bantuan Finansial: SKTM atau rekomendasi kampus — memiliki_sktm = (belum diisi)
+      cabang akademik: terpenuhi
+        [terpenuhi] Kategori Prestasi Akademis: IPK minimal 3,25 — ipk = 3.3
+        [terpenuhi] Kategori Prestasi Akademis: sertifikat prestasi akademik — sertifikat_akademik = ya
+      cabang non_akademik: tidak diketahui
+        [tidak diketahui] Kategori Prestasi Non Akademis: prestasi minimal tingkat provinsi — prestasi_non_akademik = (belum diisi)
+
+-- s5 / tuntas_kaltim --
+Beasiswa Kaltim Tuntas
+  Status: LAYAK
+  [terpenuhi] TKT-01 Warga negara Indonesia — wni = ya  {S01}
+  [terpenuhi] TKT-02 Berdomisili di Kalimantan Timur (KTP dan KK) — domisili = kab_kutai_timur  {S01}
+  [terpenuhi] TKT-03 IPK minimal 3,00 — ipk = 3.3  {S01}
+  [terpenuhi] TKT-04 Tidak sedang menerima beasiswa lain — beasiswa_aktif = []  {S01}
+
+-- s5 / jurgen_dormann --
+Beasiswa Jürgen Dormann
+  Status: TIDAK LAYAK
+  [terpenuhi] JDF-01 Mahasiswa ITS tahun kedua — semester = 3  {S01}
+  [terpenuhi] JDF-02 Departemen Teknik Elektro / Teknik Mesin / Fisika — departemen = teknik_elektro  {S01}
+  [GAGAL] JDF-03 IPK minimal 3,40 — ipk = 3.3  {S01}
+  [terpenuhi] JDF-04 Tidak sedang menerima beasiswa lain — beasiswa_aktif = []  {S01}
+
+CQ1 (s1) layak: [djarum_plus]
+CQ2 (s1, bakti_bca): tidak_layak, syarat gagal [BCA-06]
+CQ3 (s3 proposal, djarum_plus) data kurang: [aktif_organisasi,beasiswa_aktif,ipk]
+CQ4 (departemen=teknik_telekomunikasi): 17 terbuka; khusus untuk departemen ini: [zte,jurgen_dormann,synergy]
+CQ5 (s4, beasiswa aktif kip_kuliah): 15 beasiswa bentrok
+     kjmu: [sumber_dana]
+     pemuda_tangguh: [eksplisit]
+     (13 lainnya: syarat_beasiswa_tujuan = "tidak menerima beasiswa lain")
+CQ6 (s1, semester 5, IPK tetap) perubahan: [djarum_plus-(layak->tidak_layak),cendekia_baznas-(tidak_layak->layak),kjmu-(belum_dapat_diputuskan->tidak_layak)]
+CQ7 (bakti_bca, usia): BCA-03 "Masih berusia 21 tahun per 31 Desember 2025" <- Buku Saku Beasiswa ITS, entri Bakti BCA (diakses 2026-12-07)
+Data berpengaruh (s1): [4-domisili,2-penghasilan_ortu,1-sks,1-status_bekerja,1-tahun_lulus_sma,1-tanggal_lahir,1-terdaftar_dtks,1-tidak_mampu_bayar_ukt,1-wni]

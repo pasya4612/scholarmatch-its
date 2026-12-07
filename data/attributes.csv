@@ -1,0 +1,31 @@
+id,label,tipe,kategori,pertanyaan
+ipk,IPK,angka,akademik,IPK terakhir (skala 4)
+ips,IPS semester terakhir,angka,akademik,IPS semester terakhir
+semester,Semester,bulat,akademik,Semester yang sedang ditempuh
+sks,SKS lulus,bulat,akademik,Total SKS yang sudah lulus
+nilai_terendah,Nilai huruf terendah,ordinal:nilai_huruf,akademik,Nilai huruf terendah di transkrip
+skem,Skor SKEM,angka,akademik,Skor SKEM
+toefl_itp,TOEFL ITP,bulat,akademik,Skor TOEFL ITP
+toefl_ibt,TOEFL iBT,bulat,akademik,Skor TOEFL iBT
+toefl_cbt,TOEFL CBT,bulat,akademik,Skor TOEFL CBT
+ielts,IELTS,angka,akademik,Skor IELTS
+sertifikat_akademik,Sertifikat prestasi akademik,boolean,akademik,Punya sertifikat prestasi akademik?
+prestasi_non_akademik,Prestasi non-akademik tertinggi,ordinal:tingkat_prestasi,akademik,Tingkat prestasi non-akademik tertinggi
+departemen,Departemen/prodi,unit_akademik,administratif,Departemen atau prodi
+domisili,Domisili (kab/kota KTP),wilayah,administratif,Kabupaten/kota domisili sesuai KTP
+tanggal_lahir,Tanggal lahir,tanggal,administratif,Tanggal lahir
+wni,Warga negara Indonesia,boolean,administratif,Warga negara Indonesia?
+status_menikah,Status pernikahan,pilihan:belum|menikah,administratif,Status pernikahan
+aktif_organisasi,Aktif organisasi,boolean,administratif,Aktif di organisasi (dalam/luar kampus)?
+beasiswa_aktif,Beasiswa yang sedang diterima,daftar_beasiswa,administratif,Beasiswa yang sedang diterima
+skema_kipk,Skema KIP-K,bulat,administratif,Skema KIP-K yang diterima
+status_bekerja,Bekerja/terikat dinas,boolean,administratif,Sedang bekerja penuh waktu atau terikat ikatan dinas?
+tahun_lulus_sma,Tahun lulus SMA,bulat,administratif,Tahun lulus SMA/sederajat
+penghasilan_ortu,Penghasilan orang tua (Rp/bulan),angka,ekonomi,Penghasilan gabungan orang tua per bulan (Rp)
+terdaftar_dtks,Terdaftar DTKS/DTSEN,boolean,ekonomi,Keluarga terdaftar di DTKS/DTSEN?
+memiliki_sktm,Memiliki SKTM,boolean,ekonomi,Punya surat keterangan tidak mampu (SKTM)?
+pemegang_kip_kks,Pemegang KIP/KKS,boolean,ekonomi,Pemegang KIP atau Kartu Keluarga Sejahtera?
+tidak_mampu_bayar_ukt,Tidak mampu bayar UKT,boolean,ekonomi,Saat ini tidak mampu membayar UKT?
+jenjang,Jenjang,lingkup,administratif,(lingkup sistem: S1)
+jenis_pt,Jenis perguruan tinggi,lingkup,administratif,(lingkup sistem: PTN)
+usia,Usia,turunan,administratif,(diturunkan dari tanggal lahir)

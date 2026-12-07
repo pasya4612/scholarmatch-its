@@ -1,0 +1,4 @@
+- exclusiveWith refleksif (Irreflexive): inkonsisten (terdeteksi)
+- syarat sekaligus Akademik dan Ekonomi (AllDisjointClasses): inkonsisten (terdeteksi)
+- dua penyedia berbeda jenis (Functional providedBy + disjoint): inkonsisten (terdeteksi)
+- mahasiswa layak & tidak layak sekaligus (AllDisjointProperties): inkonsisten (terdeteksi)

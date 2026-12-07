@@ -1,0 +1,18 @@
+id,nama,penyedia,sumber_dana,ikatan_dinas,periode
+djarum_plus,Djarum Beasiswa Plus,djarum_foundation,swasta,false,2026
+bi_reguler,Beasiswa Bank Indonesia Reguler,bank_indonesia,bank_indonesia,false,2026
+bi_unggulan,Beasiswa Bank Indonesia Unggulan,bank_indonesia,bank_indonesia,false,2026
+bakti_bca,Beasiswa Bakti BCA,bca,swasta,false,2026
+zte,Beasiswa ZTE Indonesia,zte,swasta,false,2026
+cendekia_baznas,Beasiswa Cendekia BAZNAS,baznas,zakat,false,2026
+jurgen_dormann,Beasiswa Jürgen Dormann,abb_jdf,yayasan,false,2026
+synergy,Beasiswa Synergy Engineering,synergy,swasta,true,2026
+kjmu,Kartu Jakarta Mahasiswa Unggul (KJMU),pemprov_dki,apbd,false,2026
+pemuda_tangguh,Beasiswa Pemuda Tangguh Surabaya,pemkot_surabaya,apbd,false,2026
+tuntas_kaltim,Beasiswa Kaltim Tuntas,pemprov_kaltim,apbd,false,2026
+tuntas_kutim,Beasiswa Tuntas Kutai Timur,pemkab_kutim,apbd,false,2026
+bakti_erlangga,Beasiswa Bakti Erlangga,erlangga,swasta,false,2026
+brin_talenta,BRIN Talenta Riset dan Inovasi,brin,apbn,false,2026
+kip_kuliah,KIP Kuliah,kemdiktisaintek,apbn,false,2026
+kipk_living_cost,KIP-K Skema 2 Living Cost (IKOMA/LPDA ITS),ikoma_its,internal,false,2026
+ikoma_ukt,Bantuan UKT IKOMA ITS,ikoma_its,internal,false,2026

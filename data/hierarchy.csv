@@ -1,0 +1,30 @@
+id,label,jenis,induk
+indonesia,Indonesia,negara,
+jawa_timur,Provinsi Jawa Timur,provinsi,indonesia
+kota_surabaya,Kota Surabaya,kota,jawa_timur
+kab_sidoarjo,Kabupaten Sidoarjo,kabupaten,jawa_timur
+kab_jember,Kabupaten Jember,kabupaten,jawa_timur
+dki_jakarta,Provinsi DKI Jakarta,provinsi,indonesia
+kota_jakarta_selatan,Kota Administrasi Jakarta Selatan,kota,dki_jakarta
+kota_jakarta_timur,Kota Administrasi Jakarta Timur,kota,dki_jakarta
+kalimantan_timur,Provinsi Kalimantan Timur,provinsi,indonesia
+kab_kutai_timur,Kabupaten Kutai Timur,kabupaten,kalimantan_timur
+kota_balikpapan,Kota Balikpapan,kota,kalimantan_timur
+kota_samarinda,Kota Samarinda,kota,kalimantan_timur
+its,Institut Teknologi Sepuluh Nopember,institusi,
+fteic,Fakultas Teknologi Elektro dan Informatika Cerdas,fakultas,its
+ftirs,Fakultas Teknologi Industri dan Rekayasa Sistem,fakultas,its
+fsad,Fakultas Sains dan Analitika Data,fakultas,its
+fv,Fakultas Vokasi,fakultas,its
+teknik_informatika,Teknik Informatika,departemen,fteic
+sistem_informasi,Sistem Informasi,departemen,fteic
+teknik_elektro,Teknik Elektro,departemen,fteic
+teknik_telekomunikasi,Teknik Telekomunikasi,prodi,teknik_elektro
+teknik_komputer,Teknik Komputer,departemen,fteic
+teknik_mesin,Teknik Mesin,departemen,ftirs
+teknik_fisika,Teknik Fisika,departemen,ftirs
+teknik_kimia,Teknik Kimia,departemen,ftirs
+fisika,Fisika,departemen,fsad
+teknik_instrumentasi,Teknik Instrumentasi,departemen,fv
+teknik_kimia_industri,Teknik Kimia Industri,departemen,fv
+teknik_elektro_otomasi,Teknik Elektro Otomasi,departemen,fv

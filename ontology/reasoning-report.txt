@@ -1,0 +1,14 @@
+TBox: 317 triple; ABox: 1131 triple; total 1448 triple
+Kelas: 36; individu: 190
+HermiT: ontologi KONSISTEN
+
+NeedBasedScholarship (8): bakti_bca, bakti_erlangga, bi_reguler, brin_talenta, ikoma_ukt, kip_kuliah, kjmu, pemuda_tangguh
+RegionalScholarship (4): kjmu, pemuda_tangguh, tuntas_kaltim, tuntas_kutim
+DepartmentRestrictedScholarship (3): jurgen_dormann, synergy, zte
+DomicileRestrictedScholarship (4): kjmu, pemuda_tangguh, tuntas_kaltim, tuntas_kutim
+BondedScholarship (1): synergy
+ScholarshipRequiringOther (1): kipk_living_cost
+
+exclusiveWith (inferensi simetri) kip_kuliah -> pemuda_tangguh
+partOf (inferensi transitif) kab_kutai_timur -> indonesia, kalimantan_timur
+partOf (inferensi transitif) teknik_telekomunikasi -> fteic, its, teknik_elektro

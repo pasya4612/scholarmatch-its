@@ -1,0 +1,95 @@
+id,beasiswa,grup,cabang,atribut,operator,nilai,param,jenis,kategori,periode,teks,sumber,lokasi
+DBP-01,djarum_plus,,,jenjang,dalam,s1|d4,,wajib,administratif,2026,Mahasiswa aktif S1/D4,S01|S02,entri Djarum Beasiswa Plus
+DBP-02,djarum_plus,,,semester,eq,4,,wajib,akademik,2026,Sedang menempuh semester IV,S01|S02,entri Djarum Beasiswa Plus
+DBP-03,djarum_plus,,,ipk,ge,3.00,,wajib,akademik,2026,"IPK minimal 3,00 pada semester III dan dipertahankan hingga akhir semester IV",S01|S02,entri Djarum Beasiswa Plus
+DBP-04,djarum_plus,,,aktif_organisasi,eq,true,,wajib,administratif,2026,Aktif berorganisasi di dalam atau di luar kampus,S01|S02,entri Djarum Beasiswa Plus
+DBP-05,djarum_plus,,,beasiswa_aktif,kosong,,,wajib,administratif,2026,Tidak sedang menerima beasiswa dari pihak lain,S01,entri Djarum Beasiswa Plus
+BIR-01,bi_reguler,,,jenjang,eq,s1,,wajib,administratif,2026,Mahasiswa aktif S1 ITS,S01,entri Bank Indonesia Reguler
+BIR-02,bi_reguler,,,semester,eq,4,,prioritas,akademik,2026,Diutamakan mahasiswa semester 4,S01,entri Bank Indonesia Reguler
+BIR-03,bi_reguler,,,sks,gt,40,,wajib,akademik,2026,Telah menyelesaikan lebih dari 40 SKS,S01,entri Bank Indonesia Reguler
+BIR-04,bi_reguler,,,ipk,ge,3.00,,wajib,akademik,2026,"IPK minimal 3,00",S01,entri Bank Indonesia Reguler
+BIR-05,bi_reguler,,,usia,le,23,,wajib,administratif,2026,Usia maksimal 23 tahun,S01,entri Bank Indonesia Reguler
+BIR-06,bi_reguler,,,memiliki_sktm,eq,true,,prioritas,ekonomi,2026,Diutamakan berasal dari keluarga prasejahtera (SKTM),S01,entri Bank Indonesia Reguler
+BIR-07,bi_reguler,,,beasiswa_aktif,kosong,,,wajib,administratif,2026,Tidak sedang menerima beasiswa lain,S01,entri Bank Indonesia Reguler
+BIR-D1,bi_reguler,,,-,manual,,,dokumen,dokumen,2026,Bersedia aktif di GenBI; motivation letter dan resume; surat rekomendasi satu tokoh,S01,entri Bank Indonesia Reguler
+BIU-01,bi_unggulan,,,jenjang,eq,s1,,wajib,administratif,2026,Mahasiswa aktif S1 ITS,S01,entri Bank Indonesia Unggulan
+BIU-02,bi_unggulan,,,semester,eq,4,,prioritas,akademik,2026,Diutamakan mahasiswa semester 4,S01,entri Bank Indonesia Unggulan
+BIU-03,bi_unggulan,,,ipk,ge,3.50,,wajib,akademik,2026,"IPK minimal 3,50",S01,entri Bank Indonesia Unggulan
+BIU-04,bi_unggulan,,,usia,le,23,,wajib,administratif,2026,Usia maksimal 23 tahun,S01,entri Bank Indonesia Unggulan
+BIU-05,bi_unggulan,BIU-ENG,itp,toefl_itp,ge,500,,wajib,akademik,2026,TOEFL minimal 500 (atau setara),S01,entri Bank Indonesia Unggulan
+BIU-06,bi_unggulan,BIU-ENG,ibt,toefl_ibt,ge,61,,wajib,akademik,2026,atau TOEFL iBT minimal 61,S01,entri Bank Indonesia Unggulan
+BIU-07,bi_unggulan,BIU-ENG,cbt,toefl_cbt,ge,173,,wajib,akademik,2026,atau TOEFL CBT minimal 173,S01,entri Bank Indonesia Unggulan
+BIU-08,bi_unggulan,BIU-ENG,ielts,ielts,ge,6.0,,wajib,akademik,2026,"atau IELTS minimal 6,0",S01,entri Bank Indonesia Unggulan
+BIU-09,bi_unggulan,,,beasiswa_aktif,kosong,,,wajib,administratif,2026,Tidak sedang menerima beasiswa lain,S01,entri Bank Indonesia Unggulan
+BIU-D1,bi_unggulan,,,-,manual,,,dokumen,dokumen,2026,Motivation letter dan rencana karier berbahasa Inggris; dua surat rekomendasi,S01,entri Bank Indonesia Unggulan
+BCA-01,bakti_bca,,,wni,eq,true,,wajib,administratif,2026,Warga negara Indonesia,S01,entri Bakti BCA
+BCA-02,bakti_bca,,,status_menikah,eq,belum,,wajib,administratif,2026,Belum menikah,S01,entri Bakti BCA
+BCA-03,bakti_bca,,,usia,le,21,2025-12-31,wajib,administratif,2026,Masih berusia 21 tahun per 31 Desember 2025,S01,entri Bakti BCA
+BCA-04,bakti_bca,,,jenjang,eq,s1,,wajib,administratif,2026,Mahasiswa S1 non-vokasi,S01,entri Bakti BCA
+BCA-05,bakti_bca,,,jenis_pt,eq,ptn,,wajib,administratif,2026,Kuliah di perguruan tinggi negeri,S01,entri Bakti BCA
+BCA-06,bakti_bca,,,semester,eq,3,,wajib,akademik,2026,Sedang menempuh semester 3,S01,entri Bakti BCA
+BCA-07,bakti_bca,,,beasiswa_aktif,kosong,,,wajib,administratif,2026,Tidak sedang menerima beasiswa lain,S01,entri Bakti BCA
+BCA-08,bakti_bca,,,status_bekerja,eq,false,,wajib,administratif,2026,Tidak bekerja penuh waktu dan tidak terikat ikatan dinas,S01,entri Bakti BCA
+BCA-09,bakti_bca,BCA-KAT,finansial,ipk,ge,3.00,,wajib,akademik,2026,"Kategori Bantuan Finansial: IPK minimal 3,00",S01,entri Bakti BCA
+BCA-10,bakti_bca,BCA-KAT,finansial,memiliki_sktm,eq,true,,wajib,ekonomi,2026,Kategori Bantuan Finansial: SKTM atau rekomendasi kampus,S01,entri Bakti BCA
+BCA-11,bakti_bca,BCA-KAT,akademik,ipk,ge,3.25,,wajib,akademik,2026,"Kategori Prestasi Akademis: IPK minimal 3,25",S01,entri Bakti BCA
+BCA-12,bakti_bca,BCA-KAT,akademik,sertifikat_akademik,eq,true,,wajib,akademik,2026,Kategori Prestasi Akademis: sertifikat prestasi akademik,S01,entri Bakti BCA
+BCA-13,bakti_bca,BCA-KAT,non_akademik,prestasi_non_akademik,ge,provinsi,tingkat_prestasi,wajib,akademik,2026,Kategori Prestasi Non Akademis: prestasi minimal tingkat provinsi,S01,entri Bakti BCA
+BCA-D1,bakti_bca,,,-,manual,,,dokumen,dokumen,2026,Komitmen penuh program pengembangan satu tahun; video 30 detik untuk kategori non-akademis,S01,entri Bakti BCA
+ZTE-01,zte,,,departemen,dalam,teknik_telekomunikasi|teknik_elektro|sistem_informasi,,wajib,administratif,2026,Mahasiswa Teknik Telekomunikasi / Teknik Elektro / Sistem Informasi,S01,entri ZTE Indonesia
+ZTE-02,zte,,,ipk,ge,3.25,,wajib,akademik,2026,"IPK minimal 3,25",S01,entri ZTE Indonesia
+ZTE-03,zte,,,nilai_terendah,ge,b,nilai_huruf,wajib,akademik,2026,Tidak ada nilai di bawah B,S01,entri ZTE Indonesia
+ZTE-04,zte,,,beasiswa_aktif,kosong,,,wajib,administratif,2026,Tidak sedang menerima beasiswa lain,S01,entri ZTE Indonesia
+ZTE-D1,zte,,,-,manual,,,dokumen,dokumen,2026,Tidak mengambil cuti akademik selama menerima beasiswa,S01,entri ZTE Indonesia
+BCB-01,cendekia_baznas,,,semester,eq,5,,wajib,akademik,2026,Sedang menempuh semester 5 saat mendaftar,S01,entri Cendekia Baznas
+BCB-02,cendekia_baznas,,,ipk,ge,3.00,,wajib,akademik,2026,"IPK minimal 3,00",S01,entri Cendekia Baznas
+BCB-03,cendekia_baznas,,,beasiswa_aktif,kosong,,,wajib,administratif,2026,Tidak sedang menerima beasiswa lain,S01,entri Cendekia Baznas
+BCB-D1,cendekia_baznas,,,-,manual,,,dokumen,dokumen,2026,KTP; KK; transkrip; surat pernyataan; rekomendasi pengurus masjid/tokoh; esai,S01,entri Cendekia Baznas
+JDF-01,jurgen_dormann,,,semester,antara,3|4,,wajib,akademik,2026,Mahasiswa ITS tahun kedua,S01,entri Jürgen Dormann
+JDF-02,jurgen_dormann,,,departemen,dalam,teknik_elektro|teknik_mesin|fisika,,wajib,administratif,2026,Departemen Teknik Elektro / Teknik Mesin / Fisika,S01,entri Jürgen Dormann
+JDF-03,jurgen_dormann,,,ipk,ge,3.40,,wajib,akademik,2026,"IPK minimal 3,40",S01,entri Jürgen Dormann
+JDF-04,jurgen_dormann,,,beasiswa_aktif,kosong,,,wajib,administratif,2026,Tidak sedang menerima beasiswa lain,S01,entri Jürgen Dormann
+JDF-D1,jurgen_dormann,,,-,manual,,,dokumen,dokumen,2026,Motivation letter; rekomendasi dekan/wakil dekan; slip gaji orang tua 3 bulan,S01,entri Jürgen Dormann
+SYN-01,synergy,,,departemen,dalam,teknik_kimia_industri|teknik_instrumentasi|teknik_fisika|teknik_elektro|teknik_elektro_otomasi|teknik_kimia,,wajib,administratif,2026,Departemen Teknik Kimia Industri / Teknik Instrumentasi / Teknik Fisika / Teknik Elektro / Teknik Elektro Otomasi / Teknik Kimia,S01,entri Synergy Engineering
+SYN-02,synergy,,,ipk,ge,3.00,,wajib,akademik,2026,"IPK minimal 3,00 (transkrip semester 1-4)",S01,entri Synergy Engineering
+SYN-03,synergy,,,beasiswa_aktif,kosong,,,wajib,administratif,2026,Tidak sedang menerima beasiswa lain,S01,entri Synergy Engineering
+SYN-D1,synergy,,,-,manual,,,dokumen,dokumen,2026,Video rencana 5 tahun; registrasi myITS StudentConnect; ikatan dinas 2 tahun setelah lulus,S01,entri Synergy Engineering
+KJM-01,kjmu,,,domisili,dalam,dki_jakarta,,wajib,administratif,2026,Berdomisili di DKI Jakarta (KTP dan KK DKI),S01,entri KJMU
+KJM-02,kjmu,,,terdaftar_dtks,eq,true,,wajib,ekonomi,2026,Terdaftar di DTKS atau DTKS daerah,S01,entri KJMU
+KJM-03,kjmu,,,beasiswa_aktif,tanpa_sumber_dana,apbn|apbd,,wajib,administratif,2026,Tidak menerima bantuan pendidikan lain dari APBN/APBD,S01,entri KJMU
+KJM-04,kjmu,,,tahun_lulus_sma,ge,2023,,wajib,administratif,2026,Lulus SMA paling lama 3 tahun sebelumnya,S01,entri KJMU
+KJM-05,kjmu,,,semester,le,4,,wajib,akademik,2026,Mahasiswa on-going maksimal semester 4,S01,entri KJMU
+KJM-06,kjmu,,,jenis_pt,eq,ptn,,wajib,administratif,2026,Diterima di PTN jalur reguler,S01,entri KJMU
+PTS-01,pemuda_tangguh,,,domisili,dalam,kota_surabaya,,wajib,administratif,2026,Memiliki KTP Surabaya,S01,entri Pemuda Tangguh
+PTS-02,pemuda_tangguh,,,jenis_pt,eq,ptn,,wajib,administratif,2026,Mahasiswa PTN,S01,entri Pemuda Tangguh
+PTS-03,pemuda_tangguh,,,terdaftar_dtks,eq,true,,prioritas,ekonomi,2026,Diutamakan mahasiswa dengan keterbatasan ekonomi,S01,entri Pemuda Tangguh
+PTS-D1,pemuda_tangguh,,,-,manual,,,dokumen,dokumen,2026,Surat pernyataan tidak menerima beasiswa sejenis termasuk KIP dan PIP; transkrip dan KRS,S01,entri Pemuda Tangguh
+TKT-01,tuntas_kaltim,,,wni,eq,true,,wajib,administratif,2026,Warga negara Indonesia,S01,entri Tuntas Kaltim
+TKT-02,tuntas_kaltim,,,domisili,dalam,kalimantan_timur,,wajib,administratif,2026,Berdomisili di Kalimantan Timur (KTP dan KK),S01,entri Tuntas Kaltim
+TKT-03,tuntas_kaltim,,,ipk,ge,3.00,,wajib,akademik,2026,"IPK minimal 3,00",S01,entri Tuntas Kaltim
+TKT-04,tuntas_kaltim,,,beasiswa_aktif,kosong,,,wajib,administratif,2026,Tidak sedang menerima beasiswa lain,S01,entri Tuntas Kaltim
+TKU-01,tuntas_kutim,,,domisili,dalam,kab_kutai_timur,,wajib,administratif,2026,Berasal dari Kabupaten Kutai Timur (KTP dan KK),S01,entri Tuntas Kutai Timur
+TKU-02,tuntas_kutim,,,ipk,ge,3.00,,wajib,akademik,2026,"IPK minimal 3,00",S01,entri Tuntas Kutai Timur
+TKU-03,tuntas_kutim,,,beasiswa_aktif,kosong,,,wajib,administratif,2026,Tidak sedang menerima beasiswa lain,S01,entri Tuntas Kutai Timur
+ERL-01,bakti_erlangga,,,semester,antara,3|10,,wajib,akademik,2026,Mahasiswa aktif ITS semester 3 sampai 10,S01,entri Bakti Erlangga
+ERL-02,bakti_erlangga,,,ipk,ge,3.00,,wajib,akademik,2026,"IPK minimal 3,00",S01,entri Bakti Erlangga
+ERL-03,bakti_erlangga,,,penghasilan_ortu,le,4500000,,wajib,ekonomi,2026,Penghasilan gabungan orang tua maksimal Rp4.500.000 per bulan,S01,entri Bakti Erlangga
+ERL-04,bakti_erlangga,,,status_bekerja,eq,false,,wajib,administratif,2026,Tidak bekerja dan tidak terikat ikatan dinas,S01,entri Bakti Erlangga
+ERL-05,bakti_erlangga,,,beasiswa_aktif,kosong,,,wajib,administratif,2026,Tidak sedang menerima beasiswa lain,S01,entri Bakti Erlangga
+BRN-01,brin_talenta,,,ipk,ge,3.00,,wajib,akademik,2026,"IPK minimal 3,00",S01,entri BRIN Talenta Riset dan Inovasi
+BRN-02,brin_talenta,,,penghasilan_ortu,le,5000000,,wajib,ekonomi,2026,Penghasilan keluarga maksimal Rp5.000.000 per bulan,S01,entri BRIN Talenta Riset dan Inovasi
+BRN-03,brin_talenta,,,beasiswa_aktif,kosong,,,wajib,administratif,2026,Tidak menerima beasiswa atau pendanaan lain,S01,entri BRIN Talenta Riset dan Inovasi
+BRN-D1,brin_talenta,,,-,manual,,,dokumen,dokumen,2026,Proposal riset; kesediaan pembimbing unit BRIN; rekomendasi dekan/wakil dekan,S01,entri BRIN Talenta Riset dan Inovasi
+KIP-01,kip_kuliah,,,semester,eq,1,,wajib,akademik,2026,Pendaftar adalah mahasiswa baru,S01,entri KIP-Kuliah
+KIP-02,kip_kuliah,,,tahun_lulus_sma,ge,2024,,wajib,administratif,2026,Lulus SMA tahun berjalan atau paling lama 2 tahun sebelumnya,S01,entri KIP-Kuliah
+KIP-03,kip_kuliah,KIP-EKO,sktm,memiliki_sktm,eq,true,,wajib,ekonomi,2026,Keterbatasan ekonomi dibuktikan (SKTM),S01,entri KIP-Kuliah
+KIP-04,kip_kuliah,KIP-EKO,kip_kks,pemegang_kip_kks,eq,true,,wajib,ekonomi,2026,atau pemegang KIP / Kartu Keluarga Sejahtera,S01,entri KIP-Kuliah
+KIP-05,kip_kuliah,KIP-EKO,dtks,terdaftar_dtks,eq,true,,wajib,ekonomi,2026,atau terdaftar di DTKS,S01,entri KIP-Kuliah
+KLC-01,kipk_living_cost,,,beasiswa_aktif,memuat,kip_kuliah,,wajib,administratif,2026,Penerima aktif KIP-Kuliah,S01,entri KIP-K Skema 2 Living Cost
+KLC-02,kipk_living_cost,,,skema_kipk,eq,2,,wajib,administratif,2026,KIP-Kuliah Skema 2,S01,entri KIP-K Skema 2 Living Cost
+KLC-03,kipk_living_cost,,,ips,ge,3.00,,wajib,akademik,2026,IPS semester minimal 3,S01,entri KIP-K Skema 2 Living Cost
+KLC-04,kipk_living_cost,,,skem,ge,2.5,,wajib,akademik,2026,"Skor SKEM minimal 2,5",S01,entri KIP-K Skema 2 Living Cost
+KLC-D1,kipk_living_cost,,,-,manual,,,dokumen,dokumen,2026,Unggah kontrak kinerja KIP-K tiap semester via myITS StudentConnect,S01,entri KIP-K Skema 2 Living Cost
+IKM-01,ikoma_ukt,,,tidak_mampu_bayar_ukt,eq,true,,wajib,ekonomi,2026,Benar-benar tidak mampu membayar UKT,S01,entri Bantuan UKT IKOMA ITS
+IKM-02,ikoma_ukt,,,beasiswa_aktif,kosong,,,wajib,administratif,2026,Tidak menerima beasiswa atau bantuan lain,S01,entri Bantuan UKT IKOMA ITS
+IKM-D1,ikoma_ukt,,,-,manual,,,dokumen,dokumen,2026,Menandatangani SPTJM,S01,entri Bantuan UKT IKOMA ITS

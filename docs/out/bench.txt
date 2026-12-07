@@ -1,0 +1,2 @@
+laporan_json (17 beasiswa + what-if): median 4.2 ms, p95 5.5 ms, n=300
+deterministik: True

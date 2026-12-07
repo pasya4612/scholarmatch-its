@@ -1,0 +1,148 @@
+@prefix :     <http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch> a owl:Ontology ;
+    rdfs:label "ScholarMatch ITS — ontologi kelayakan beasiswa S1 ITS"@id ;
+    owl:versionInfo "Model & Build, Desember 2026" .
+
+#################################################################
+#  Kelas inti
+#################################################################
+:Student      a owl:Class ; rdfs:comment "Profil mahasiswa; tidak disimpan, hanya hidup per permintaan."@id .
+:Scholarship  a owl:Class .
+:Provider     a owl:Class .
+:Source       a owl:Class .
+:Attribute    a owl:Class ; rdfs:comment "Kosakata atribut mahasiswa yang diperiksa syarat (ipk, semester, ...)."@id .
+:Requirement  a owl:Class .
+
+# Bentuk syarat
+:AtomicRequirement      rdfs:subClassOf :Requirement ; a owl:Class .
+:DisjunctiveRequirement rdfs:subClassOf :Requirement ; a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty :hasAlternative ;
+                      owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+                      owl:onClass :AtomicRequirement ] .
+:DocumentRequirement    rdfs:subClassOf :Requirement ; a owl:Class ;
+    rdfs:comment "Dokumen/komitmen; ditampilkan sebagai checklist, tidak dievaluasi otomatis."@id .
+[] a owl:AllDisjointClasses ; owl:members ( :AtomicRequirement :DisjunctiveRequirement :DocumentRequirement ) .
+
+# Kategori syarat atomik (dari proposal)
+:AcademicRequirement       rdfs:subClassOf :AtomicRequirement ; a owl:Class .
+:AdministrativeRequirement rdfs:subClassOf :AtomicRequirement ; a owl:Class .
+:EconomicRequirement       rdfs:subClassOf :AtomicRequirement ; a owl:Class .
+[] a owl:AllDisjointClasses ; owl:members ( :AcademicRequirement :AdministrativeRequirement :EconomicRequirement ) .
+
+# Penyedia
+:CentralGovernment  rdfs:subClassOf :Provider ; a owl:Class .
+:RegionalGovernment rdfs:subClassOf :Provider ; a owl:Class .
+:PrivateIndustry    rdfs:subClassOf :Provider ; a owl:Class .
+:Foundation         rdfs:subClassOf :Provider ; a owl:Class .
+:ITSInternal        rdfs:subClassOf :Provider ; a owl:Class .
+:StateInstitution   rdfs:subClassOf :Provider ; a owl:Class ; rdfs:comment "Lembaga negara non-kementerian, mis. Bank Indonesia, BAZNAS."@id .
+[] a owl:AllDisjointClasses ; owl:members ( :CentralGovernment :RegionalGovernment :PrivateIndustry
+                                           :Foundation :ITSInternal :StateInstitution ) .
+
+# Sumber
+:OfficialITSSource rdfs:subClassOf :Source ; a owl:Class .
+:NewsSource        rdfs:subClassOf :Source ; a owl:Class .
+
+# Wilayah dan unit akademik (hierarki partOf)
+:Place        a owl:Class .
+:Region       rdfs:subClassOf :Place ; a owl:Class .
+:Country      rdfs:subClassOf :Region ; a owl:Class .
+:Province     rdfs:subClassOf :Region ; a owl:Class .
+:RegencyCity  rdfs:subClassOf :Region ; a owl:Class .
+:AcademicUnit rdfs:subClassOf :Place ; a owl:Class .
+:Institution  rdfs:subClassOf :AcademicUnit ; a owl:Class .
+:Faculty      rdfs:subClassOf :AcademicUnit ; a owl:Class .
+:Department   rdfs:subClassOf :AcademicUnit ; a owl:Class .
+:StudyProgram rdfs:subClassOf :AcademicUnit ; a owl:Class .
+:Region owl:disjointWith :AcademicUnit .
+
+#################################################################
+#  Relasi (object property)
+#################################################################
+:receives    a owl:ObjectProperty ; rdfs:domain :Student ; rdfs:range :Scholarship .
+:providedBy  a owl:ObjectProperty , owl:FunctionalProperty ; rdfs:domain :Scholarship ; rdfs:range :Provider .
+:involvesRequirement a owl:ObjectProperty ; rdfs:domain :Scholarship ; rdfs:range :Requirement ;
+    rdfs:comment "Syarat yang terlibat, langsung atau sebagai alternatif dalam syarat disjungtif."@id .
+:hasRequirement a owl:ObjectProperty ; rdfs:subPropertyOf :involvesRequirement ;
+    rdfs:domain :Scholarship ; rdfs:range :Requirement .
+:hasAlternative a owl:ObjectProperty ; rdfs:domain :DisjunctiveRequirement ; rdfs:range :AtomicRequirement .
+:involvesRequirement owl:propertyChainAxiom ( :hasRequirement :hasAlternative ) .
+:sourcedFrom a owl:ObjectProperty ; rdfs:domain :Requirement ; rdfs:range :Source .
+:onAttribute a owl:ObjectProperty , owl:FunctionalProperty ; rdfs:domain :AtomicRequirement ; rdfs:range :Attribute .
+:refersTo    a owl:ObjectProperty ; rdfs:domain :Requirement .
+:exclusiveWith a owl:ObjectProperty , owl:SymmetricProperty , owl:IrreflexiveProperty ;
+    rdfs:domain :Scholarship ; rdfs:range :Scholarship .
+:partOf      a owl:ObjectProperty , owl:TransitiveProperty ; rdfs:domain :Place ; rdfs:range :Place .
+:livesIn     a owl:ObjectProperty ; rdfs:domain :Student ; rdfs:range :Region .
+:studiesIn   a owl:ObjectProperty ; rdfs:domain :Student ; rdfs:range :AcademicUnit .
+
+# Relasi keluaran: DIDEKLARASIKAN, TIDAK PERNAH DISIMPAN. Diisi rule engine (Prolog)
+# karena keputusan tiga-nilai butuh closed-world reasoning yang tidak ada di OWL.
+:isEligibleFor    a owl:ObjectProperty ; rdfs:domain :Student ; rdfs:range :Scholarship .
+:isNotEligibleFor a owl:ObjectProperty ; rdfs:domain :Student ; rdfs:range :Scholarship .
+:isUndecidedFor   a owl:ObjectProperty ; rdfs:domain :Student ; rdfs:range :Scholarship .
+[] a owl:AllDisjointProperties ; owl:members ( :isEligibleFor :isNotEligibleFor :isUndecidedFor ) .
+
+#################################################################
+#  Atribut data (data property)
+#################################################################
+:name          a owl:DatatypeProperty ; rdfs:range xsd:string .
+:period        a owl:DatatypeProperty , owl:FunctionalProperty ; rdfs:range xsd:integer .
+:fundingSource a owl:DatatypeProperty ; rdfs:domain :Scholarship ; rdfs:range xsd:string .
+:bondedService a owl:DatatypeProperty , owl:FunctionalProperty ; rdfs:domain :Scholarship ; rdfs:range xsd:boolean .
+:operator      a owl:DatatypeProperty ; rdfs:domain :AtomicRequirement ; rdfs:range xsd:string .
+:value         a owl:DatatypeProperty ; rdfs:domain :AtomicRequirement ; rdfs:range xsd:string .
+:parameter     a owl:DatatypeProperty ; rdfs:domain :AtomicRequirement ; rdfs:range xsd:string .
+:kind          a owl:DatatypeProperty ; rdfs:domain :Requirement ; rdfs:range xsd:string ;
+    rdfs:comment "wajib | prioritas | dokumen"@id .
+:branch        a owl:DatatypeProperty ; rdfs:domain :AtomicRequirement ; rdfs:range xsd:string .
+:text          a owl:DatatypeProperty ; rdfs:domain :Requirement ; rdfs:range xsd:string .
+:url           a owl:DatatypeProperty ; rdfs:domain :Source ; rdfs:range xsd:anyURI .
+:accessDate    a owl:DatatypeProperty ; rdfs:domain :Source ; rdfs:range xsd:dateTime .
+# skema profil mahasiswa (dari proposal)
+:gpa             a owl:DatatypeProperty , owl:FunctionalProperty ; rdfs:domain :Student ; rdfs:range xsd:decimal .
+:lastSemesterGpa a owl:DatatypeProperty , owl:FunctionalProperty ; rdfs:domain :Student ; rdfs:range xsd:decimal .
+:semester        a owl:DatatypeProperty , owl:FunctionalProperty ; rdfs:domain :Student ; rdfs:range xsd:integer .
+:birthDate       a owl:DatatypeProperty , owl:FunctionalProperty ; rdfs:domain :Student ; rdfs:range xsd:dateTime .
+:activeInOrganization a owl:DatatypeProperty ; rdfs:domain :Student ; rdfs:range xsd:boolean .
+:parentIncome    a owl:DatatypeProperty ; rdfs:domain :Student ; rdfs:range xsd:decimal .
+
+#################################################################
+#  Aksioma tambahan
+#################################################################
+:Scholarship rdfs:subClassOf
+    [ a owl:Restriction ; owl:onProperty :providedBy ; owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass :Provider ] ,
+    [ a owl:Restriction ; owl:onProperty :hasRequirement ; owl:someValuesFrom :Requirement ] .
+:AtomicRequirement rdfs:subClassOf
+    [ a owl:Restriction ; owl:onProperty :sourcedFrom ; owl:someValuesFrom :Source ] ,
+    [ a owl:Restriction ; owl:onProperty :onAttribute ; owl:someValuesFrom :Attribute ] .
+
+#################################################################
+#  Kelas terdefinisi (diklasifikasi otomatis oleh reasoner DL)
+#################################################################
+:NeedBasedScholarship a owl:Class ; rdfs:label "Beasiswa dengan kriteria ekonomi"@id ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Scholarship
+        [ a owl:Restriction ; owl:onProperty :involvesRequirement ; owl:someValuesFrom :EconomicRequirement ] ) ] .
+:RegionalScholarship a owl:Class ; rdfs:label "Beasiswa pemerintah daerah"@id ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Scholarship
+        [ a owl:Restriction ; owl:onProperty :providedBy ; owl:someValuesFrom :RegionalGovernment ] ) ] .
+:DepartmentRestrictedScholarship a owl:Class ; rdfs:label "Beasiswa terbatas departemen"@id ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Scholarship
+        [ a owl:Restriction ; owl:onProperty :involvesRequirement ;
+          owl:someValuesFrom [ a owl:Restriction ; owl:onProperty :refersTo ; owl:someValuesFrom :AcademicUnit ] ] ) ] .
+:DomicileRestrictedScholarship a owl:Class ; rdfs:label "Beasiswa terbatas wilayah domisili"@id ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Scholarship
+        [ a owl:Restriction ; owl:onProperty :involvesRequirement ;
+          owl:someValuesFrom [ a owl:Restriction ; owl:onProperty :refersTo ; owl:someValuesFrom :Region ] ] ) ] .
+:BondedScholarship a owl:Class ; rdfs:label "Beasiswa dengan ikatan dinas"@id ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Scholarship
+        [ a owl:Restriction ; owl:onProperty :bondedService ; owl:hasValue true ] ) ] .
+:ScholarshipRequiringOther a owl:Class ; rdfs:label "Beasiswa yang mensyaratkan beasiswa lain"@id ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Scholarship
+        [ a owl:Restriction ; owl:onProperty :involvesRequirement ;
+          owl:someValuesFrom [ a owl:Restriction ; owl:onProperty :refersTo ; owl:someValuesFrom :Scholarship ] ] ) ] .

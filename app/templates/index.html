@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScholarMatch ITS</title>
+<style>
+  :root { --ink:#1b2a3a; --muted:#5b6b7c; --line:#dbe3ec; --bg:#f4f7fb; --blue:#1f5fa8;
+          --ok:#1f8a4c; --okbg:#e6f4ec; --no:#c0392b; --nobg:#fbeaea; --un:#b7791f; --unbg:#fdf3e1; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Poppins, system-ui, sans-serif; color:var(--ink); background:var(--bg); font-size:14px; }
+  header { background:var(--blue); color:#fff; padding:14px 28px; display:flex; align-items:baseline; gap:14px; }
+  header h1 { margin:0; font-size:20px; } header span { opacity:.85; font-size:13px; }
+  main { display:grid; grid-template-columns: 380px 1fr; gap:20px; padding:20px 28px; align-items:start; }
+  form, .panel { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px; }
+  fieldset { border:none; padding:0; margin:0 0 12px; }
+  legend { font-weight:600; color:var(--blue); margin-bottom:6px; }
+  .grid { display:grid; grid-template-columns: 1fr 1fr; gap:8px 10px; }
+  label { font-size:12px; color:var(--muted); display:block; }
+  input, select { width:100%; padding:6px 8px; border:1px solid var(--line); border-radius:6px; font:inherit; font-size:13px; }
+  .full { grid-column: 1 / -1; }
+  .checks { display:grid; grid-template-columns: 1fr 1fr; gap:2px 8px; font-size:12px; }
+  .checks input { width:auto; }
+  button { margin-top:6px; width:100%; padding:10px; background:var(--blue); color:#fff; border:0; border-radius:8px; font:inherit; font-weight:600; cursor:pointer; }
+  .summary { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px; }
+  .pill { padding:6px 12px; border-radius:999px; font-weight:600; font-size:13px; }
+  .layak { background:var(--okbg); color:var(--ok); } .tidak_layak { background:var(--nobg); color:var(--no); }
+  .belum_dapat_diputuskan { background:var(--unbg); color:var(--un); } .perlu_verifikasi_manual { background:#eef; color:#446; }
+  h2 { font-size:15px; margin:4px 0 8px; }
+  .chips span { display:inline-block; background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:3px 8px; margin:0 6px 6px 0; font-size:12px; }
+  details.card { border:1px solid var(--line); border-radius:8px; margin-bottom:8px; background:#fff; }
+  details.card > summary { list-style:none; cursor:pointer; padding:10px 12px; display:flex; justify-content:space-between; gap:10px; align-items:center; }
+  .card .name { font-weight:600; } .card .prov { color:var(--muted); font-size:12px; }
+  .card .why { color:var(--no); font-size:12px; }
+  .badge { font-size:12px; padding:3px 9px; border-radius:999px; white-space:nowrap; font-weight:600; }
+  .body { padding:0 12px 10px; border-top:1px solid var(--line); }
+  ul.req { list-style:none; margin:8px 0; padding:0; }
+  ul.req li { padding:4px 0; display:grid; grid-template-columns: 18px 1fr; gap:6px; font-size:13px; }
+  .t { color:var(--ok); } .f { color:var(--no); } .u { color:var(--un); }
+  .data { color:var(--muted); font-size:12px; } .src { color:var(--muted); font-size:11px; }
+  .src a { color:var(--muted); }
+  .branch { margin-left:14px; font-size:12px; color:var(--muted); }
+  .note { font-size:12px; color:var(--muted); margin-top:6px; }
+  .ask { background:var(--unbg); border-radius:6px; padding:6px 10px; font-size:12px; margin-top:6px; }
+  .empty { color:var(--muted); padding:40px; text-align:center; }
+</style>
+</head>
+<body>
+<header><h1>ScholarMatch ITS</h1><span>Penalaran kelayakan beasiswa S1 ITS berbasis aturan · periode 2026</span></header>
+<main>
+<form method="post">
+  {% for kat, judul in kategori %}
+  <fieldset><legend>{{ judul }}</legend><div class="grid">
+  {% for a in atribut if a.Kat == kat %}
+    {% set v = form.get(a.Id, '') %}
+    {% if a.Tipe == 'daftar_beasiswa' %}
+      <div class="full"><label>{{ a.Label }}</label>
+        <div class="checks">
+          <label><input type="checkbox" name="tanpa_beasiswa" value="1" {% if form.get('tanpa_beasiswa') %}checked{% endif %}> Tidak menerima beasiswa</label>
+          {% for b in opsi.beasiswa %}<label><input type="checkbox" name="{{ a.Id }}" value="{{ b.Id }}" {% if b.Id in form.getlist(a.Id) %}checked{% endif %}> {{ b.Label }}</label>{% endfor %}
+        </div></div>
+    {% else %}
+      <div class="{{ 'full' if a.Tipe in ('wilayah','unit_akademik') else '' }}"><label for="{{ a.Id }}">{{ a.Label }}</label>
+      {% if a.Tipe == 'boolean' %}
+        <select name="{{ a.Id }}" id="{{ a.Id }}"><option value="">—</option>
+          <option value="true" {% if v=='true' %}selected{% endif %}>Ya</option>
+          <option value="false" {% if v=='false' %}selected{% endif %}>Tidak</option></select>
+      {% elif a.Tipe in ('wilayah', 'unit_akademik') %}
+        {% set daftar = opsi.domisili if a.Tipe == 'wilayah' else opsi.departemen %}
+        <select name="{{ a.Id }}" id="{{ a.Id }}"><option value="">—</option>
+          {% for o in daftar %}<option value="{{ o.Id }}" {% if v==o.Id %}selected{% endif %}>{{ o.Label }}</option>{% endfor %}</select>
+      {% elif a.Tipe.startswith('pilihan:') %}
+        <select name="{{ a.Id }}" id="{{ a.Id }}"><option value="">—</option>
+          {% for o in a.Tipe[8:].split('|') %}<option value="{{ o }}" {% if v==o %}selected{% endif %}>{{ o }}</option>{% endfor %}</select>
+      {% elif a.Tipe.startswith('ordinal:') %}
+        <select name="{{ a.Id }}" id="{{ a.Id }}"><option value="">—</option>
+          {% for s in opsi.skala if s.S == a.Tipe[8:] %}<option value="{{ s.V }}" {% if v==s.V %}selected{% endif %}>{{ s.V|upper if a.Tipe.endswith('huruf') else s.V }}</option>{% endfor %}</select>
+      {% elif a.Tipe == 'tanggal' %}
+        <input type="date" name="{{ a.Id }}" id="{{ a.Id }}" value="{{ v }}">
+      {% else %}
+        <input type="number" step="{{ '1' if a.Tipe == 'bulat' else '0.01' }}" name="{{ a.Id }}" id="{{ a.Id }}" value="{{ v }}">
+      {% endif %}</div>
+    {% endif %}
+  {% endfor %}
+  </div></fieldset>
+  {% endfor %}
+  <input type="hidden" name="tanggal_evaluasi" value="{{ form.get('tanggal_evaluasi', '') }}">
+  <button type="submit">Periksa kelayakan</button>
+  <p class="note">Kolom boleh dikosongkan. Data kosong tidak dianggap gagal: sistem menandainya "belum dapat diputuskan" dan menanyakannya.</p>
+</form>
+
+<section>
+{% if not hasil %}
+  <div class="panel empty">Isi data di kiri lalu tekan <b>Periksa kelayakan</b>.</div>
+{% else %}
+  <div class="panel">
+    <div class="summary">
+      {% for s in ['layak','belum_dapat_diputuskan','tidak_layak'] %}<span class="pill {{ s }}">{{ label[s] }}: {{ hasil.ringkasan[s] }}</span>{% endfor %}
+    </div>
+    {% if hasil.data_berpengaruh %}
+      <h2>Lengkapi data ini untuk memutuskan lebih banyak beasiswa</h2>
+      <div class="chips">{% for d in hasil.data_berpengaruh[:5] %}<span>{{ d.label }} · {{ d.jumlah }} beasiswa</span>{% endfor %}</div>
+    {% endif %}
+    {% if hasil.semester_depan %}
+      <h2>Semester depan (IPK tetap)</h2>
+      <div class="chips">{% for c in hasil.semester_depan %}<span>{{ c.nama }}: {{ label[c.sekarang] }} → <b>{{ label[c.berikutnya] }}</b></span>{% endfor %}</div>
+    {% endif %}
+  </div>
+  <div style="height:12px"></div>
+  {% for b in hasil.beasiswa %}
+  <details class="card" {% if b.status != 'tidak_layak' %}open{% endif %}>
+    <summary>
+      <div><div class="name">{{ b.nama }}</div><div class="prov">{{ b.penyedia }}{% if b.ikatan_dinas %} · ikatan dinas{% endif %}</div>
+        {% if b.status == 'tidak_layak' %}<div class="why">Gagal: {% for s in b.syarat if s.hasil == 'f' %}{{ s.teks }}{% if not loop.last %}; {% endif %}{% endfor %}</div>{% endif %}
+      </div>
+      <span class="badge {{ b.status }}">{{ label[b.status] }}</span>
+    </summary>
+    <div class="body">
+      <ul class="req">
+      {% for s in b.syarat %}
+        <li><span class="{{ s.hasil }}">{{ {'t':'✓','f':'✗','u':'?'}[s.hasil] }}</span>
+          <div>{{ s.teks }}
+            {% if s.atribut %}<span class="data"> — {{ s.atribut }} = {{ s.aktual }}</span>{% endif %}
+            {% for c in s.cabang %}<div class="branch"><span class="{{ c.hasil }}">{{ {'t':'✓','f':'✗','u':'?'}[c.hasil] }}</span> cabang {{ c.label }}:
+              {% for a in c.atom %}{{ a.teks }} ({{ a.atribut }} = {{ a.aktual }}){% if not loop.last %}; {% endif %}{% endfor %}</div>{% endfor %}
+            <div class="src">{% for r in s.sumber %}{% if r.url %}<a href="{{ r.url }}">{{ r.judul }}</a>{% else %}{{ r.id }}{% endif %}, {{ r.lokasi }}{% if not loop.last %} · {% endif %}{% endfor %}</div>
+          </div></li>
+      {% endfor %}
+      </ul>
+      {% for s in b.prioritas %}<div class="note">Prioritas (tidak memengaruhi status): {{ s.teks }} — {{ {'t':'terpenuhi','f':'tidak terpenuhi','u':'belum diisi'}[s.hasil] }}</div>{% endfor %}
+      {% if b.dokumen %}<div class="note">Dokumen/komitmen (diperiksa manual): {{ b.dokumen|join('; ') }}</div>{% endif %}
+      {% if b.data_kurang %}<div class="ask">Perlu diisi: {% for d in b.data_kurang %}{{ d.pertanyaan }}{% if not loop.last %} · {% endif %}{% endfor %}</div>{% endif %}
+    </div>
+  </details>
+  {% endfor %}
+{% endif %}
+</section>
+</main>
+</body>
+</html>

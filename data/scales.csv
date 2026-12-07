@@ -1,0 +1,13 @@
+skala,nilai,peringkat
+nilai_huruf,e,0
+nilai_huruf,d,1
+nilai_huruf,c,2
+nilai_huruf,bc,3
+nilai_huruf,b,4
+nilai_huruf,ab,5
+nilai_huruf,a,6
+tingkat_prestasi,kampus,1
+tingkat_prestasi,kota,2
+tingkat_prestasi,provinsi,3
+tingkat_prestasi,nasional,4
+tingkat_prestasi,internasional,5

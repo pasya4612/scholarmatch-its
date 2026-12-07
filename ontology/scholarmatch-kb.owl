@@ -1,0 +1,2082 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIR-D1">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DocumentRequirement"/>
+    <kind>dokumen</kind>
+    <text>Bersedia aktif di GenBI; motivation letter dan resume; surat rekomendasi satu tokoh</text>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b12">
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b13"/>
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegionalGovernment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KJM-03">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <value>apbn|apbd</value>
+    <text>Tidak menerima bantuan pendidikan lain dari APBN/APBD</text>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_beasiswa_aktif"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <kind>wajib</kind>
+    <operator>tanpa_sumber_dana</operator>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_sertifikat_akademik">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>Sertifikat prestasi akademik</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_jenjang">
+    <name>Jenjang</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_synergy">
+    <name>PT Synergy Engineering</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#PrivateIndustry"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KIP-05">
+    <operator>eq</operator>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_terdaftar_dtks"/>
+    <branch>dtks</branch>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <value>true</value>
+    <kind>wajib</kind>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#EconomicRequirement"/>
+    <text>atau terdaftar di DTKS</text>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ERL-03">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_penghasilan_ortu"/>
+    <kind>wajib</kind>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#EconomicRequirement"/>
+    <operator>le</operator>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <text>Penghasilan gabungan orang tua maksimal Rp4.500.000 per bulan</text>
+    <value>4500000</value>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_pemprov_dki">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegionalGovernment"/>
+    <name>Pemerintah Provinsi DKI Jakarta</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_tuntas_kutim">
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_TKU-01"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_TKU-02"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_TKU-03"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_pemkab_kutim"/>
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</bondedService>
+    <name>Beasiswa Tuntas Kutai Timur</name>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <fundingSource>apbd</fundingSource>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-10">
+    <text>Kategori Bantuan Finansial: SKTM atau rekomendasi kampus</text>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#EconomicRequirement"/>
+    <value>true</value>
+    <kind>wajib</kind>
+    <operator>eq</operator>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_memiliki_sktm"/>
+    <branch>finansial</branch>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_cendekia_baznas">
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_baznas"/>
+    <fundingSource>zakat</fundingSource>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCB-01"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCB-03"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCB-D1"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCB-02"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <name>Beasiswa Cendekia BAZNAS</name>
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</bondedService>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ERL-05">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <operator>kosong</operator>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <text>Tidak sedang menerima beasiswa lain</text>
+    <kind>wajib</kind>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_beasiswa_aktif"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-11">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <branch>akademik</branch>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <operator>ge</operator>
+    <kind>wajib</kind>
+    <value>3.25</value>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ipk"/>
+    <text>Kategori Prestasi Akademis: IPK minimal 3,25</text>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KIP-01">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_semester"/>
+    <kind>wajib</kind>
+    <operator>eq</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <value>1</value>
+    <text>Pendaftar adalah mahasiswa baru</text>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KJM-06">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>Diterima di PTN jalur reguler</text>
+    <kind>wajib</kind>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_jenis_pt"/>
+    <operator>eq</operator>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <value>ptn</value>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KLC-D1">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <text>Unggah kontrak kinerja KIP-K tiap semester via myITS StudentConnect</text>
+    <kind>dokumen</kind>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DocumentRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-03">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <value>3.50</value>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <operator>ge</operator>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ipk"/>
+    <text>IPK minimal 3,50</text>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <kind>wajib</kind>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#birthDate">
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Student"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCB-02">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <value>3.00</value>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>IPK minimal 3,00</text>
+    <kind>wajib</kind>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <operator>ge</operator>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ipk"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b24">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#hasRequirement"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Requirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIR-02">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_semester"/>
+    <operator>eq</operator>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <kind>prioritas</kind>
+    <value>4</value>
+    <text>Diutamakan mahasiswa semester 4</text>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_fteic">
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_its"/>
+    <name>Fakultas Teknologi Elektro dan Informatika Cerdas</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#ScholarshipRequiringOther">
+    <owl:equivalentClass rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b49"/>
+    <rdfs:label xml:lang="id">Beasiswa yang mensyaratkan beasiswa lain</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_SYN-D1">
+    <kind>dokumen</kind>
+    <text>Video rencana 5 tahun; registrasi myITS StudentConnect; ikatan dinas 2 tahun setelah lulus</text>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DocumentRequirement"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_SYN-01">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_instrumentasi"/>
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_kimia"/>
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_fisika"/>
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_elektro_otomasi"/>
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_elektro"/>
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_kimia_industri"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_departemen"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <operator>dalam</operator>
+    <kind>wajib</kind>
+    <text>Departemen Teknik Kimia Industri / Teknik Instrumentasi / Teknik Fisika / Teknik Elektro / Teknik Elektro Otomasi / Teknik Kimia</text>
+    <value>teknik_kimia_industri|teknik_instrumentasi|teknik_fisika|teknik_elektro|teknik_elektro_otomasi|teknik_kimia</value>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b35">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b38"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_sistem_informasi">
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_fteic"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Department"/>
+    <name>Sistem Informasi</name>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b3">
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b4"/>
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AtomicRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_DBP-03">
+    <kind>wajib</kind>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S02"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <operator>ge</operator>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ipk"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <text>IPK minimal 3,00 pada semester III dan dipertahankan hingga akhir semester IV</text>
+    <value>3.00</value>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_kab_kutai_timur">
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_kalimantan_timur"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegencyCity"/>
+    <name>Kabupaten Kutai Timur</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-09">
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_beasiswa_aktif"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <operator>kosong</operator>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <text>Tidak sedang menerima beasiswa lain</text>
+    <kind>wajib</kind>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_kjmu">
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KJM-05"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KJM-03"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KJM-02"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KJM-01"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KJM-06"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KJM-04"/>
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</bondedService>
+    <fundingSource>apbd</fundingSource>
+    <name>Kartu Jakarta Mahasiswa Unggul (KJMU)</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_pemprov_dki"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-04">
+    <text>Usia maksimal 23 tahun</text>
+    <operator>le</operator>
+    <kind>wajib</kind>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_usia"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <value>23</value>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_TKT-01">
+    <value>true</value>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <kind>wajib</kind>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_wni"/>
+    <operator>eq</operator>
+    <text>Warga negara Indonesia</text>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_PTS-D1">
+    <kind>dokumen</kind>
+    <text>Surat pernyataan tidak menerima beasiswa sejenis termasuk KIP dan PIP; transkrip dan KRS</text>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DocumentRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#branch">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AtomicRequirement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-08">
+    <value>6.0</value>
+    <kind>wajib</kind>
+    <text>atau IELTS minimal 6,0</text>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ielts"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <branch>ielts</branch>
+    <operator>ge</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_wni">
+    <name>Warga negara Indonesia</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIR-06">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <kind>prioritas</kind>
+    <text>Diutamakan berasal dari keluarga prasejahtera (SKTM)</text>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#EconomicRequirement"/>
+    <value>true</value>
+    <operator>eq</operator>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_memiliki_sktm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-07">
+    <kind>wajib</kind>
+    <text>Tidak sedang menerima beasiswa lain</text>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_beasiswa_aktif"/>
+    <operator>kosong</operator>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BRN-02">
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_penghasilan_ortu"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#EconomicRequirement"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>Penghasilan keluarga maksimal Rp5.000.000 per bulan</text>
+    <operator>le</operator>
+    <kind>wajib</kind>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <value>5000000</value>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_sks">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>SKS lulus</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_IKM-01">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#EconomicRequirement"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <value>true</value>
+    <kind>wajib</kind>
+    <text>Benar-benar tidak mampu membayar UKT</text>
+    <operator>eq</operator>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_tidak_mampu_bayar_ukt"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ERL-01">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <kind>wajib</kind>
+    <text>Mahasiswa aktif ITS semester 3 sampai 10</text>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_semester"/>
+    <operator>antara</operator>
+    <value>3|10</value>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_synergy">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <name>Beasiswa Synergy Engineering</name>
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</bondedService>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_SYN-02"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_SYN-D1"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_SYN-01"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_SYN-03"/>
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_synergy"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <fundingSource>swasta</fundingSource>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_DBP-02">
+    <value>4</value>
+    <operator>eq</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S02"/>
+    <text>Sedang menempuh semester IV</text>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_semester"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <kind>wajib</kind>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b42">
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#refersTo"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Region"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KLC-03">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <kind>wajib</kind>
+    <value>3.00</value>
+    <operator>ge</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <text>IPS semester minimal 3</text>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ips"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_bank_indonesia">
+    <name>Bank Indonesia</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#StateInstitution"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Region">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Place"/>
+    <owl:disjointWith rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicUnit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_bakti_bca">
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-D1"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-04"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-06"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-05"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-02"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-KAT"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-08"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-03"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-01"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-07"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <name>Beasiswa Bakti BCA</name>
+    <fundingSource>swasta</fundingSource>
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</bondedService>
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_bca"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_zte">
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</bondedService>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ZTE-04"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ZTE-03"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ZTE-02"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ZTE-D1"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ZTE-01"/>
+    <fundingSource>swasta</fundingSource>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_zte"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <name>Beasiswa ZTE Indonesia</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-13">
+    <branch>non_akademik</branch>
+    <operator>ge</operator>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_prestasi_non_akademik"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <text>Kategori Prestasi Non Akademis: prestasi minimal tingkat provinsi</text>
+    <value>provinsi</value>
+    <kind>wajib</kind>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <parameter>tingkat_prestasi</parameter>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-06">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <kind>wajib</kind>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_semester"/>
+    <operator>eq</operator>
+    <value>3</value>
+    <text>Sedang menempuh semester 3</text>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ZTE-02">
+    <text>IPK minimal 3,25</text>
+    <kind>wajib</kind>
+    <operator>ge</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ipk"/>
+    <value>3.25</value>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_ikoma_ukt">
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_IKM-D1"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_IKM-02"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_IKM-01"/>
+    <name>Bantuan UKT IKOMA ITS</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</bondedService>
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_ikoma_its"/>
+    <fundingSource>internal</fundingSource>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_bakti_erlangga">
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ERL-02"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ERL-03"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ERL-04"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ERL-01"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ERL-05"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <fundingSource>swasta</fundingSource>
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</bondedService>
+    <name>Beasiswa Bakti Erlangga</name>
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_erlangga"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-06">
+    <operator>ge</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_toefl_ibt"/>
+    <kind>wajib</kind>
+    <branch>ibt</branch>
+    <value>61</value>
+    <text>atau TOEFL iBT minimal 61</text>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#value">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AtomicRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#accessDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Source"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#period">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KIP-04">
+    <text>atau pemegang KIP / Kartu Keluarga Sejahtera</text>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#EconomicRequirement"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <kind>wajib</kind>
+    <operator>eq</operator>
+    <branch>kip_kks</branch>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <value>true</value>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_pemegang_kip_kks"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_DBP-01">
+    <text>Mahasiswa aktif S1/D4</text>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <value>s1|d4</value>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_jenjang"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <operator>dalam</operator>
+    <kind>wajib</kind>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S02"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_TKT-02">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <operator>dalam</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <kind>wajib</kind>
+    <text>Berdomisili di Kalimantan Timur (KTP dan KK)</text>
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_kalimantan_timur"/>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_domisili"/>
+    <value>kalimantan_timur</value>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-03">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <parameter>2025-12-31</parameter>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <value>21</value>
+    <text>Masih berusia 21 tahun per 31 Desember 2025</text>
+    <kind>wajib</kind>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_usia"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <operator>le</operator>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b39">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b36"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="id">Kosakata atribut mahasiswa yang diperiksa syarat (ipk, semester, ...).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b41">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#involvesRequirement"/>
+    <owl:someValuesFrom rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b42"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_semester">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>Semester</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_beasiswa_aktif">
+    <name>Beasiswa yang sedang diterima</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_TKU-01">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <operator>dalam</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <kind>wajib</kind>
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_kab_kutai_timur"/>
+    <text>Berasal dari Kabupaten Kutai Timur (KTP dan KK)</text>
+    <value>kab_kutai_timur</value>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_domisili"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b37">
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicUnit"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#refersTo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KJM-04">
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_tahun_lulus_sma"/>
+    <value>2023</value>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <operator>ge</operator>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <kind>wajib</kind>
+    <text>Lulus SMA paling lama 3 tahun sebelumnya</text>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b31">
+    <owl:intersectionOf rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b33"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_SYN-03">
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_beasiswa_aktif"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <operator>kosong</operator>
+    <text>Tidak sedang menerima beasiswa lain</text>
+    <kind>wajib</kind>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b51">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#refersTo"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KIP-03">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <kind>wajib</kind>
+    <value>true</value>
+    <branch>sktm</branch>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#EconomicRequirement"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_memiliki_sktm"/>
+    <text>Keterbatasan ekonomi dibuktikan (SKTM)</text>
+    <operator>eq</operator>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_IKM-D1">
+    <kind>dokumen</kind>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <text>Menandatangani SPTJM</text>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DocumentRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_instrumentasi">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Department"/>
+    <name>Teknik Instrumentasi</name>
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_fv"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-02">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>Belum menikah</text>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_status_menikah"/>
+    <kind>wajib</kind>
+    <operator>eq</operator>
+    <value>belum</value>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b40">
+    <owl:intersectionOf rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b43"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#isUndecidedFor">
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Student"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_kip_kuliah">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <name>KIP Kuliah</name>
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</bondedService>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KIP-01"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KIP-EKO"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KIP-02"/>
+    <fundingSource>apbn</fundingSource>
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_kemdiktisaintek"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegionalScholarship">
+    <rdfs:label xml:lang="id">Beasiswa pemerintah daerah</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b31"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_PTS-01">
+    <text>Memiliki KTP Surabaya</text>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_domisili"/>
+    <value>kota_surabaya</value>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_kota_surabaya"/>
+    <operator>dalam</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <kind>wajib</kind>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b32">
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#providedBy"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegionalGovernment"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_kab_jember">
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_jawa_timur"/>
+    <name>Kabupaten Jember</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegencyCity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-05">
+    <operator>ge</operator>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <value>500</value>
+    <branch>itp</branch>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_toefl_itp"/>
+    <kind>wajib</kind>
+    <text>TOEFL minimal 500 (atau setara)</text>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-D1">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <text>Komitmen penuh program pengembangan satu tahun; video 30 detik untuk kategori non-akademis</text>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DocumentRequirement"/>
+    <kind>dokumen</kind>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIR-03">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <kind>wajib</kind>
+    <value>40</value>
+    <text>Telah menyelesaikan lebih dari 40 SKS</text>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_sks"/>
+    <operator>gt</operator>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#NewsSource">
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Source"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ZTE-01">
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_elektro"/>
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_sistem_informasi"/>
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_telekomunikasi"/>
+    <operator>dalam</operator>
+    <kind>wajib</kind>
+    <value>teknik_telekomunikasi|teknik_elektro|sistem_informasi</value>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>Mahasiswa Teknik Telekomunikasi / Teknik Elektro / Sistem Informasi</text>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_departemen"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_JDF-02">
+    <kind>wajib</kind>
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_elektro"/>
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_mesin"/>
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_fisika"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_departemen"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <text>Departemen Teknik Elektro / Teknik Mesin / Fisika</text>
+    <value>teknik_elektro|teknik_mesin|fisika</value>
+    <operator>dalam</operator>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_DBP-04">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S02"/>
+    <value>true</value>
+    <text>Aktif berorganisasi di dalam atau di luar kampus</text>
+    <kind>wajib</kind>
+    <operator>eq</operator>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_aktif_organisasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_tuntas_kaltim">
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_TKT-03"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_TKT-04"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_TKT-01"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_TKT-02"/>
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_pemprov_kaltim"/>
+    <name>Beasiswa Kaltim Tuntas</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <fundingSource>apbd</fundingSource>
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</bondedService>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_fv">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Faculty"/>
+    <name>Fakultas Vokasi</name>
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_its"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCB-03">
+    <kind>wajib</kind>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>Tidak sedang menerima beasiswa lain</text>
+    <operator>kosong</operator>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_beasiswa_aktif"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KJM-02">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <value>true</value>
+    <kind>wajib</kind>
+    <operator>eq</operator>
+    <text>Terdaftar di DTKS atau DTKS daerah</text>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#EconomicRequirement"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_terdaftar_dtks"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_PTS-02">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <value>ptn</value>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_jenis_pt"/>
+    <kind>wajib</kind>
+    <text>Mahasiswa PTN</text>
+    <operator>eq</operator>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KIP-EKO">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DisjunctiveRequirement"/>
+    <kind>wajib</kind>
+    <hasAlternative rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KIP-05"/>
+    <hasAlternative rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KIP-04"/>
+    <hasAlternative rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KIP-03"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#exclusiveWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_jurgen_dormann">
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_JDF-01"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_JDF-04"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_JDF-D1"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_JDF-03"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_JDF-02"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <name>Beasiswa Jürgen Dormann</name>
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_abb_jdf"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</bondedService>
+    <fundingSource>yayasan</fundingSource>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_erlangga">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#PrivateIndustry"/>
+    <name>Erlangga</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_prestasi_non_akademik">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>Prestasi non-akademik tertinggi</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCB-D1">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <text>KTP; KK; transkrip; surat pernyataan; rekomendasi pengurus masjid/tokoh; esai</text>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DocumentRequirement"/>
+    <kind>dokumen</kind>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#text">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Requirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#OfficialITSSource">
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Source"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#lastSemesterGpa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Student"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b45">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b47"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIR-05">
+    <operator>le</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <text>Usia maksimal 23 tahun</text>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_usia"/>
+    <value>23</value>
+    <kind>wajib</kind>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KJM-05">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <kind>wajib</kind>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_semester"/>
+    <operator>le</operator>
+    <text>Mahasiswa on-going maksimal semester 4</text>
+    <value>4</value>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b25">
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Source"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sourcedFrom"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIR-04">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <text>IPK minimal 3,00</text>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ipk"/>
+    <kind>wajib</kind>
+    <value>3.00</value>
+    <operator>ge</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_TKU-02">
+    <text>IPK minimal 3,00</text>
+    <operator>ge</operator>
+    <value>3.00</value>
+    <kind>wajib</kind>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ipk"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_status_bekerja">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>Bekerja/terikat dinas</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_kab_sidoarjo">
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_jawa_timur"/>
+    <name>Kabupaten Sidoarjo</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegencyCity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DocumentRequirement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="id">Dokumen/komitmen; ditampilkan sebagai checklist, tidak dievaluasi otomatis.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Requirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-12">
+    <kind>wajib</kind>
+    <operator>eq</operator>
+    <text>Kategori Prestasi Akademis: sertifikat prestasi akademik</text>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <value>true</value>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_sertifikat_akademik"/>
+    <branch>akademik</branch>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_djarum_foundation">
+    <name>Djarum Foundation</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#PrivateIndustry"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ZTE-04">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_beasiswa_aktif"/>
+    <operator>kosong</operator>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <kind>wajib</kind>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>Tidak sedang menerima beasiswa lain</text>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#semester">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Student"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b47">
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b48"/>
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#receives">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Student"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_zte">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#PrivateIndustry"/>
+    <name>PT ZTE Indonesia</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-07">
+    <branch>cbt</branch>
+    <value>173</value>
+    <text>atau TOEFL CBT minimal 173</text>
+    <operator>ge</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_toefl_cbt"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <kind>wajib</kind>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ipk">
+    <name>IPK</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-08">
+    <value>false</value>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <kind>wajib</kind>
+    <operator>eq</operator>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_status_bekerja"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <text>Tidak bekerja penuh waktu dan tidak terikat ikatan dinas</text>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegionalGovernment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Provider"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b1">
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#hasAlternative"/>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AtomicRequirement"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_brin_talenta">
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_brin"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BRN-D1"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BRN-03"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BRN-01"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BRN-02"/>
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</bondedService>
+    <name>BRIN Talenta Riset dan Inovasi</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <fundingSource>apbn</fundingSource>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b38">
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b39"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_bi_reguler">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_bank_indonesia"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIR-03"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIR-07"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIR-06"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIR-01"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIR-02"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIR-04"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIR-D1"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIR-05"/>
+    <name>Beasiswa Bank Indonesia Reguler</name>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <fundingSource>bank_indonesia</fundingSource>
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</bondedService>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b28">
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#involvesRequirement"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#EconomicRequirement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_tanggal_lahir">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>Tanggal lahir</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCB-01">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_semester"/>
+    <value>5</value>
+    <text>Sedang menempuh semester 5 saat mendaftar</text>
+    <kind>wajib</kind>
+    <operator>eq</operator>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_jenis_pt">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>Jenis perguruan tinggi</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIR-01">
+    <kind>wajib</kind>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_jenjang"/>
+    <operator>eq</operator>
+    <value>s1</value>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>Mahasiswa aktif S1 ITS</text>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BRN-03">
+    <kind>wajib</kind>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <operator>kosong</operator>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_beasiswa_aktif"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <text>Tidak menerima beasiswa atau pendanaan lain</text>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_PTS-03">
+    <kind>prioritas</kind>
+    <operator>eq</operator>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_terdaftar_dtks"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <value>true</value>
+    <text>Diutamakan mahasiswa dengan keterbatasan ekonomi</text>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#EconomicRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_departemen">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>Departemen/prodi</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-09">
+    <value>3.00</value>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <branch>finansial</branch>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ipk"/>
+    <text>Kategori Bantuan Finansial: IPK minimal 3,00</text>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <operator>ge</operator>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <kind>wajib</kind>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_mesin">
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_ftirs"/>
+    <name>Teknik Mesin</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Student">
+    <rdfs:comment xml:lang="id">Profil mahasiswa; tidak disimpan, hanya hidup per permintaan.</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b6">
+    <owl:members rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b7"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S02">
+    <url rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.kompas.tv/pendidikan/661858/djarum-beasiswa-plus-2026-2027-resmi-dibuka-cek-syarat-dan-jadwal-pendaftarannya</url>
+    <name>Djarum Beasiswa Plus 2026/2027 Resmi Dibuka</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#NewsSource"/>
+    <accessDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-07T00:00:00</accessDate>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_nilai_terendah">
+    <name>Nilai huruf terendah</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_pemkab_kutim">
+    <name>Pemerintah Kabupaten Kutai Timur</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegionalGovernment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_bi_unggulan">
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</bondedService>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-02"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-ENG"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-01"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-D1"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-04"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-03"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-09"/>
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_bank_indonesia"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <fundingSource>bank_indonesia</fundingSource>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <name>Beasiswa Bank Indonesia Unggulan</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KJM-01">
+    <operator>dalam</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>Berdomisili di DKI Jakarta (KTP dan KK DKI)</text>
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_dki_jakarta"/>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_domisili"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <value>dki_jakarta</value>
+    <kind>wajib</kind>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b36">
+    <owl:someValuesFrom rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b37"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#involvesRequirement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01">
+    <url rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.its.ac.id/telektro/wp-content/uploads/sites/27/2026/11/Buku-Saku-Beasiswa-ITS.pdf</url>
+    <name>Buku Saku Beasiswa ITS</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#OfficialITSSource"/>
+    <accessDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-07T00:00:00</accessDate>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#involvesRequirement">
+    <owl:propertyChainAxiom rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b17"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <rdfs:comment xml:lang="id">Syarat yang terlibat, langsung atau sebagai alternatif dalam syarat disjungtif.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Requirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_DBP-05">
+    <text>Tidak sedang menerima beasiswa dari pihak lain</text>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <operator>kosong</operator>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <kind>wajib</kind>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_beasiswa_aktif"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b50">
+    <owl:someValuesFrom rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b51"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#involvesRequirement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KLC-02">
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_skema_kipk"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <value>2</value>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <kind>wajib</kind>
+    <text>KIP-Kuliah Skema 2</text>
+    <operator>eq</operator>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_JDF-04">
+    <operator>kosong</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <text>Tidak sedang menerima beasiswa lain</text>
+    <kind>wajib</kind>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_beasiswa_aktif"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_kimia_industri">
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_fv"/>
+    <name>Teknik Kimia Industri</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b16">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#StateInstitution"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_indonesia">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Country"/>
+    <name>Indonesia</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_TKT-03">
+    <text>IPK minimal 3,00</text>
+    <kind>wajib</kind>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <value>3.00</value>
+    <operator>ge</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ipk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_elektro_otomasi">
+    <name>Teknik Elektro Otomasi</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Department"/>
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_fv"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_toefl_itp">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>TOEFL ITP</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#studiesIn">
+    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicUnit"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Student"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b26">
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#onAttribute"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_toefl_ibt">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>TOEFL iBT</name>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b27">
+    <owl:intersectionOf rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b29"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_TKU-03">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>Tidak sedang menerima beasiswa lain</text>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_beasiswa_aktif"/>
+    <operator>kosong</operator>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <kind>wajib</kind>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-ENG">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DisjunctiveRequirement"/>
+    <hasAlternative rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-06"/>
+    <hasAlternative rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-05"/>
+    <hasAlternative rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-08"/>
+    <hasAlternative rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-07"/>
+    <kind>wajib</kind>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BRN-01">
+    <text>IPK minimal 3,00</text>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <value>3.00</value>
+    <operator>ge</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <kind>wajib</kind>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ipk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#bondedService">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b14">
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Foundation"/>
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b15"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DisjunctiveRequirement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b1"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Requirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_kipk_living_cost">
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KLC-04"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KLC-D1"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KLC-03"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KLC-01"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KLC-02"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <fundingSource>internal</fundingSource>
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</bondedService>
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_ikoma_its"/>
+    <name>KIP-K Skema 2 Living Cost (IKOMA/LPDA ITS)</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-04">
+    <kind>wajib</kind>
+    <text>Mahasiswa S1 non-vokasi</text>
+    <operator>eq</operator>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <value>s1</value>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_jenjang"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BRN-D1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DocumentRequirement"/>
+    <kind>dokumen</kind>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>Proposal riset; kesediaan pembimbing unit BRIN; rekomendasi dekan/wakil dekan</text>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b52">
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b53"/>
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b5">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DocumentRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-02">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <kind>prioritas</kind>
+    <value>4</value>
+    <text>Diutamakan mahasiswa semester 4</text>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_semester"/>
+    <operator>eq</operator>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ielts">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>IELTS</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_penghasilan_ortu">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>Penghasilan orang tua (Rp/bulan)</name>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b17">
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b18"/>
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#hasRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KLC-04">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <operator>ge</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <value>2.5</value>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_skem"/>
+    <kind>wajib</kind>
+    <text>Skor SKEM minimal 2,5</text>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#isNotEligibleFor">
+    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Student"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-01">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>Mahasiswa aktif S1 ITS</text>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <kind>wajib</kind>
+    <operator>eq</operator>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_jenjang"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <value>s1</value>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_pemuda_tangguh">
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_pemkot_surabaya"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_PTS-02"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_PTS-D1"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_PTS-01"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_PTS-03"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <exclusiveWith rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_kip_kuliah"/>
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</bondedService>
+    <fundingSource>apbd</fundingSource>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <name>Beasiswa Pemuda Tangguh Surabaya</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#NeedBasedScholarship">
+    <owl:equivalentClass rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b27"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="id">Beasiswa dengan kriteria ekonomi</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_JDF-01">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <text>Mahasiswa ITS tahun kedua</text>
+    <operator>antara</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <kind>wajib</kind>
+    <value>3|4</value>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_semester"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_TKT-04">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>Tidak sedang menerima beasiswa lain</text>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_beasiswa_aktif"/>
+    <operator>kosong</operator>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <kind>wajib</kind>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_telekomunikasi">
+    <name>Teknik Telekomunikasi</name>
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_elektro"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#StudyProgram"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-05">
+    <kind>wajib</kind>
+    <text>Kuliah di perguruan tinggi negeri</text>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <value>ptn</value>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_jenis_pt"/>
+    <operator>eq</operator>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ERL-02">
+    <text>IPK minimal 3,00</text>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <value>3.00</value>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <operator>ge</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <kind>wajib</kind>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ipk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_IKM-02">
+    <operator>kosong</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>Tidak menerima beasiswa atau bantuan lain</text>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <kind>wajib</kind>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_beasiswa_aktif"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#gpa">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Student"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_komputer">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Department"/>
+    <name>Teknik Komputer</name>
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_fteic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#providedBy">
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Provider"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b48">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b46"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIR-07">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>Tidak sedang menerima beasiswa lain</text>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_beasiswa_aktif"/>
+    <operator>kosong</operator>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <kind>wajib</kind>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_JDF-03">
+    <kind>wajib</kind>
+    <value>3.40</value>
+    <operator>ge</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ipk"/>
+    <text>IPK minimal 3,40</text>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#operator">
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AtomicRequirement"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_SYN-02">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <value>3.00</value>
+    <operator>ge</operator>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <text>IPK minimal 3,00 (transkrip semester 1-4)</text>
+    <kind>wajib</kind>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ipk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_djarum_plus">
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_DBP-05"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_DBP-02"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_DBP-03"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_DBP-01"/>
+    <hasRequirement rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_DBP-04"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <bondedService rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</bondedService>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <fundingSource>swasta</fundingSource>
+    <name>Djarum Beasiswa Plus</name>
+    <providedBy rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_djarum_foundation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Faculty">
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicUnit"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Institution">
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicUnit"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#ITSInternal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Provider"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KLC-01">
+    <kind>wajib</kind>
+    <value>kip_kuliah</value>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <refersTo rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sch_kip_kuliah"/>
+    <text>Penerima aktif KIP-Kuliah</text>
+    <operator>memuat</operator>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_beasiswa_aktif"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#EconomicRequirement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AtomicRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_ftirs">
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_its"/>
+    <name>Fakultas Teknologi Industri dan Rekayasa Sistem</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#sourcedFrom">
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Requirement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Source"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_JDF-D1">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DocumentRequirement"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <text>Motivation letter; rekomendasi dekan/wakil dekan; slip gaji orang tua 3 bulan</text>
+    <kind>dokumen</kind>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_kota_samarinda">
+    <name>Kota Samarinda</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegencyCity"/>
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_kalimantan_timur"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#onAttribute">
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AtomicRequirement"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_domisili">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>Domisili (kab/kota KTP)</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_bca">
+    <name>PT Bank Central Asia Tbk</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#PrivateIndustry"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_fisika">
+    <name>Teknik Fisika</name>
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_ftirs"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_pemprov_kaltim">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegionalGovernment"/>
+    <name>Pemerintah Provinsi Kalimantan Timur</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement">
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AtomicRequirement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_ikoma_its">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#ITSInternal"/>
+    <name>IKOMA / LPDA ITS</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_KIP-02">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>Lulus SMA tahun berjalan atau paling lama 2 tahun sebelumnya</text>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_tahun_lulus_sma"/>
+    <value>2024</value>
+    <operator>ge</operator>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <kind>wajib</kind>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#partOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Place"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Place"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_skem">
+    <name>Skor SKEM</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_fsad">
+    <name>Fakultas Sains dan Analitika Data</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Faculty"/>
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_its"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_terdaftar_dtks">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>Terdaftar DTKS/DTSEN</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ZTE-03">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <operator>ge</operator>
+    <kind>wajib</kind>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <value>b</value>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_nilai_terendah"/>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <parameter>nilai_huruf</parameter>
+    <text>Tidak ada nilai di bawah B</text>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#parentIncome">
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Student"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b49">
+    <owl:intersectionOf rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b52"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b15">
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#ITSInternal"/>
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b16"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b10">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b11"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionInfo>Model &amp; Build, Desember 2026</owl:versionInfo>
+    <rdfs:label xml:lang="id">ScholarMatch ITS — ontologi kelayakan beasiswa S1 ITS</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_abb_jdf">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Foundation"/>
+    <name>ABB Jürgen Dormann Foundation</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_kota_balikpapan">
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_kalimantan_timur"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegencyCity"/>
+    <name>Kota Balikpapan</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_skema_kipk">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>Skema KIP-K</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DepartmentRestrictedScholarship">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="id">Beasiswa terbatas departemen</rdfs:label>
+    <owl:equivalentClass rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b35"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_jawa_timur">
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_indonesia"/>
+    <name>Provinsi Jawa Timur</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Province"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ERL-04">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <value>false</value>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <text>Tidak bekerja dan tidak terikat ikatan dinas</text>
+    <kind>wajib</kind>
+    <operator>eq</operator>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_status_bekerja"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#PrivateIndustry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Provider"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_ips">
+    <name>IPS semester terakhir</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BIU-D1">
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DocumentRequirement"/>
+    <kind>dokumen</kind>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <text>Motivation letter dan rencana karier berbahasa Inggris; dua surat rekomendasi</text>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicUnit">
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Place"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AtomicRequirement">
+    <rdfs:subClassOf rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b25"/>
+    <rdfs:subClassOf rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b26"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Requirement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#kind">
+    <rdfs:comment xml:lang="id">wajib | prioritas | dokumen</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Requirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b23">
+    <owl:onClass rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Provider"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#providedBy"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b4">
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DisjunctiveRequirement"/>
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b9">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#EconomicRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#parameter">
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AtomicRequirement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b18">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#hasAlternative"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DomicileRestrictedScholarship">
+    <rdfs:label xml:lang="id">Beasiswa terbatas wilayah domisili</rdfs:label>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b40"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#hasAlternative">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AtomicRequirement"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DisjunctiveRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement">
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AtomicRequirement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b19">
+    <owl:members rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b20"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointProperties"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#activeInOrganization">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Student"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_ZTE-D1">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DocumentRequirement"/>
+    <text>Tidak mengambil cuti akademik selama menerima beasiswa</text>
+    <kind>dokumen</kind>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-01">
+    <period rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</period>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+    <kind>wajib</kind>
+    <operator>eq</operator>
+    <text>Warga negara Indonesia</text>
+    <sourcedFrom rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#src_S01"/>
+    <onAttribute rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_wni"/>
+    <value>true</value>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_kota_jakarta_selatan">
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_dki_jakarta"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegencyCity"/>
+    <name>Kota Administrasi Jakarta Selatan</name>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b8">
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b9"/>
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AdministrativeRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_status_menikah">
+    <name>Status pernikahan</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegencyCity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Region"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#isEligibleFor">
+    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Student"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_kimia">
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_ftirs"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Department"/>
+    <name>Teknik Kimia</name>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b34">
+    <rdf:first rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b32"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b22">
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#isUndecidedFor"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b44">
+    <rdf:first rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b41"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_tidak_mampu_bayar_ukt">
+    <name>Tidak mampu bayar UKT</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#hasRequirement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Requirement"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#involvesRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#StateInstitution">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="id">Lembaga negara non-kementerian, mis. Bank Indonesia, BAZNAS.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Provider"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b29">
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b30"/>
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_elektro">
+    <name>Teknik Elektro</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Department"/>
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_fteic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_toefl_cbt">
+    <name>TOEFL CBT</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Department">
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicUnit"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#url">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Source"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#refersTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Requirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b33">
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b34"/>
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b53">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b50"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_kota_jakarta_timur">
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_dki_jakarta"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegencyCity"/>
+    <name>Kota Administrasi Jakarta Timur</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_its">
+    <name>Institut Teknologi Sepuluh Nopember</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Institution"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b11">
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#CentralGovernment"/>
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b12"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b13">
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b14"/>
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#PrivateIndustry"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Provider">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_pemkot_surabaya">
+    <name>Pemerintah Kota Surabaya</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegionalGovernment"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b30">
+    <rdf:first rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b28"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_baznas">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#StateInstitution"/>
+    <name>BAZNAS RI</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Place">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b46">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#bondedService"/>
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_kota_surabaya">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#RegencyCity"/>
+    <name>Kota Surabaya</name>
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_jawa_timur"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_teknik_informatika">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Department"/>
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_fteic"/>
+    <name>Teknik Informatika</name>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b21">
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#isNotEligibleFor"/>
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b22"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_usia">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>Usia</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#BondedScholarship">
+    <owl:equivalentClass rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b45"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="id">Beasiswa dengan ikatan dinas</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_pemegang_kip_kks">
+    <name>Pemegang KIP/KKS</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_brin">
+    <name>Badan Riset dan Inovasi Nasional</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#CentralGovernment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_aktif_organisasi">
+    <name>Aktif organisasi</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_kalimantan_timur">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Province"/>
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_indonesia"/>
+    <name>Provinsi Kalimantan Timur</name>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b43">
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b44"/>
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b7">
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicRequirement"/>
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#StudyProgram">
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#AcademicUnit"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#prov_kemdiktisaintek">
+    <name>Kemendiktisaintek</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#CentralGovernment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#livesIn">
+    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Region"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Student"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship">
+    <rdfs:subClassOf rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b23"/>
+    <rdfs:subClassOf rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b24"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_tahun_lulus_sma">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+    <name>Tahun lulus SMA</name>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b20">
+    <rdf:rest rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b21"/>
+    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#isEligibleFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Country">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Region"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-KAT">
+    <hasAlternative rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-13"/>
+    <hasAlternative rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-11"/>
+    <hasAlternative rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-10"/>
+    <hasAlternative rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-09"/>
+    <hasAlternative rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#req_BCA-12"/>
+    <kind>wajib</kind>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#DisjunctiveRequirement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Province">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Region"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_fisika">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Department"/>
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_fsad"/>
+    <name>Fisika</name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#name">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_dki_jakarta">
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Province"/>
+    <partOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#place_indonesia"/>
+    <name>Provinsi DKI Jakarta</name>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b2">
+    <owl:members rdf:nodeID="n8f77e966abbf42b2bee00354b87755a1b3"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Foundation">
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Provider"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#fundingSource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Scholarship"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#attr_memiliki_sktm">
+    <name>Memiliki SKTM</name>
+    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Attribute"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#CentralGovernment">
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Provider"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Requirement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#Source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

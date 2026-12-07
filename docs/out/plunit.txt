@@ -1,0 +1,8 @@
+% PL-Unit: kleene .. passed 0.000 sec
+% PL-Unit: batas_nilai .... passed 0.004 sec
+% PL-Unit: tiga_nilai .... passed 0.000 sec
+% PL-Unit: turunan ..... passed 0.000 sec
+% PL-Unit: disjungsi .... passed 0.000 sec
+% PL-Unit: eksklusivitas .... passed 0.000 sec
+% PL-Unit: konsistensi ... passed 0.001 sec
+% All 26 tests passed

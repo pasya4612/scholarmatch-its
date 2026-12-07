@@ -1,0 +1,16 @@
+id,nama,jenis
+djarum_foundation,Djarum Foundation,swasta_industri
+bank_indonesia,Bank Indonesia,lembaga
+bca,PT Bank Central Asia Tbk,swasta_industri
+zte,PT ZTE Indonesia,swasta_industri
+baznas,BAZNAS RI,lembaga
+abb_jdf,ABB Jürgen Dormann Foundation,yayasan
+synergy,PT Synergy Engineering,swasta_industri
+pemprov_dki,Pemerintah Provinsi DKI Jakarta,pemerintah_daerah
+pemkot_surabaya,Pemerintah Kota Surabaya,pemerintah_daerah
+pemprov_kaltim,Pemerintah Provinsi Kalimantan Timur,pemerintah_daerah
+pemkab_kutim,Pemerintah Kabupaten Kutai Timur,pemerintah_daerah
+erlangga,Erlangga,swasta_industri
+brin,Badan Riset dan Inovasi Nasional,pemerintah_pusat
+kemdiktisaintek,Kemendiktisaintek,pemerintah_pusat
+ikoma_its,IKOMA / LPDA ITS,internal_its

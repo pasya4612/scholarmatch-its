@@ -1,0 +1,1640 @@
+@prefix : <http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/rsbp-c/ontologies/2026/scholarmatch> a owl:Ontology ;
+    rdfs:label "ScholarMatch ITS — ontologi kelayakan beasiswa S1 ITS"@id ;
+    owl:versionInfo "Model & Build, Desember 2026" .
+
+:BondedScholarship a owl:Class ;
+    rdfs:label "Beasiswa dengan ikatan dinas"@id ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :Scholarship [ a owl:Restriction ;
+                        owl:hasValue true ;
+                        owl:onProperty :bondedService ] ) ] .
+
+:DepartmentRestrictedScholarship a owl:Class ;
+    rdfs:label "Beasiswa terbatas departemen"@id ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :Scholarship [ a owl:Restriction ;
+                        owl:onProperty :involvesRequirement ;
+                        owl:someValuesFrom [ a owl:Restriction ;
+                                owl:onProperty :refersTo ;
+                                owl:someValuesFrom :AcademicUnit ] ] ) ] .
+
+:DomicileRestrictedScholarship a owl:Class ;
+    rdfs:label "Beasiswa terbatas wilayah domisili"@id ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :Scholarship [ a owl:Restriction ;
+                        owl:onProperty :involvesRequirement ;
+                        owl:someValuesFrom [ a owl:Restriction ;
+                                owl:onProperty :refersTo ;
+                                owl:someValuesFrom :Region ] ] ) ] .
+
+:NeedBasedScholarship a owl:Class ;
+    rdfs:label "Beasiswa dengan kriteria ekonomi"@id ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :Scholarship [ a owl:Restriction ;
+                        owl:onProperty :involvesRequirement ;
+                        owl:someValuesFrom :EconomicRequirement ] ) ] .
+
+:RegionalScholarship a owl:Class ;
+    rdfs:label "Beasiswa pemerintah daerah"@id ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :Scholarship [ a owl:Restriction ;
+                        owl:onProperty :providedBy ;
+                        owl:someValuesFrom :RegionalGovernment ] ) ] .
+
+:ScholarshipRequiringOther a owl:Class ;
+    rdfs:label "Beasiswa yang mensyaratkan beasiswa lain"@id ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :Scholarship [ a owl:Restriction ;
+                        owl:onProperty :involvesRequirement ;
+                        owl:someValuesFrom [ a owl:Restriction ;
+                                owl:onProperty :refersTo ;
+                                owl:someValuesFrom :Scholarship ] ] ) ] .
+
+:accessDate a owl:DatatypeProperty ;
+    rdfs:domain :Source ;
+    rdfs:range xsd:dateTime .
+
+:activeInOrganization a owl:DatatypeProperty ;
+    rdfs:domain :Student ;
+    rdfs:range xsd:boolean .
+
+:attr_tanggal_lahir a :Attribute ;
+    :name "Tanggal lahir" .
+
+:birthDate a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Student ;
+    rdfs:range xsd:dateTime .
+
+:branch a owl:DatatypeProperty ;
+    rdfs:domain :AtomicRequirement ;
+    rdfs:range xsd:string .
+
+:exclusiveWith a owl:IrreflexiveProperty,
+        owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:domain :Scholarship ;
+    rdfs:range :Scholarship .
+
+:fundingSource a owl:DatatypeProperty ;
+    rdfs:domain :Scholarship ;
+    rdfs:range xsd:string .
+
+:gpa a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Student ;
+    rdfs:range xsd:decimal .
+
+:kind a owl:DatatypeProperty ;
+    rdfs:comment "wajib | prioritas | dokumen"@id ;
+    rdfs:domain :Requirement ;
+    rdfs:range xsd:string .
+
+:lastSemesterGpa a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Student ;
+    rdfs:range xsd:decimal .
+
+:livesIn a owl:ObjectProperty ;
+    rdfs:domain :Student ;
+    rdfs:range :Region .
+
+:name a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+:operator a owl:DatatypeProperty ;
+    rdfs:domain :AtomicRequirement ;
+    rdfs:range xsd:string .
+
+:parameter a owl:DatatypeProperty ;
+    rdfs:domain :AtomicRequirement ;
+    rdfs:range xsd:string .
+
+:parentIncome a owl:DatatypeProperty ;
+    rdfs:domain :Student ;
+    rdfs:range xsd:decimal .
+
+:partOf a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:domain :Place ;
+    rdfs:range :Place .
+
+:period a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:range xsd:integer .
+
+:place_kab_jember a :RegencyCity ;
+    :name "Kabupaten Jember" ;
+    :partOf :place_jawa_timur .
+
+:place_kab_sidoarjo a :RegencyCity ;
+    :name "Kabupaten Sidoarjo" ;
+    :partOf :place_jawa_timur .
+
+:place_kota_balikpapan a :RegencyCity ;
+    :name "Kota Balikpapan" ;
+    :partOf :place_kalimantan_timur .
+
+:place_kota_jakarta_selatan a :RegencyCity ;
+    :name "Kota Administrasi Jakarta Selatan" ;
+    :partOf :place_dki_jakarta .
+
+:place_kota_jakarta_timur a :RegencyCity ;
+    :name "Kota Administrasi Jakarta Timur" ;
+    :partOf :place_dki_jakarta .
+
+:place_kota_samarinda a :RegencyCity ;
+    :name "Kota Samarinda" ;
+    :partOf :place_kalimantan_timur .
+
+:place_teknik_informatika a :Department ;
+    :name "Teknik Informatika" ;
+    :partOf :place_fteic .
+
+:place_teknik_komputer a :Department ;
+    :name "Teknik Komputer" ;
+    :partOf :place_fteic .
+
+:receives a owl:ObjectProperty ;
+    rdfs:domain :Student ;
+    rdfs:range :Scholarship .
+
+:sch_bakti_bca a :Scholarship ;
+    :bondedService false ;
+    :fundingSource "swasta" ;
+    :hasRequirement :req_BCA-01,
+        :req_BCA-02,
+        :req_BCA-03,
+        :req_BCA-04,
+        :req_BCA-05,
+        :req_BCA-06,
+        :req_BCA-07,
+        :req_BCA-08,
+        :req_BCA-D1,
+        :req_BCA-KAT ;
+    :name "Beasiswa Bakti BCA" ;
+    :period 2026 ;
+    :providedBy :prov_bca .
+
+:sch_bakti_erlangga a :Scholarship ;
+    :bondedService false ;
+    :fundingSource "swasta" ;
+    :hasRequirement :req_ERL-01,
+        :req_ERL-02,
+        :req_ERL-03,
+        :req_ERL-04,
+        :req_ERL-05 ;
+    :name "Beasiswa Bakti Erlangga" ;
+    :period 2026 ;
+    :providedBy :prov_erlangga .
+
+:sch_bi_reguler a :Scholarship ;
+    :bondedService false ;
+    :fundingSource "bank_indonesia" ;
+    :hasRequirement :req_BIR-01,
+        :req_BIR-02,
+        :req_BIR-03,
+        :req_BIR-04,
+        :req_BIR-05,
+        :req_BIR-06,
+        :req_BIR-07,
+        :req_BIR-D1 ;
+    :name "Beasiswa Bank Indonesia Reguler" ;
+    :period 2026 ;
+    :providedBy :prov_bank_indonesia .
+
+:sch_bi_unggulan a :Scholarship ;
+    :bondedService false ;
+    :fundingSource "bank_indonesia" ;
+    :hasRequirement :req_BIU-01,
+        :req_BIU-02,
+        :req_BIU-03,
+        :req_BIU-04,
+        :req_BIU-09,
+        :req_BIU-D1,
+        :req_BIU-ENG ;
+    :name "Beasiswa Bank Indonesia Unggulan" ;
+    :period 2026 ;
+    :providedBy :prov_bank_indonesia .
+
+:sch_brin_talenta a :Scholarship ;
+    :bondedService false ;
+    :fundingSource "apbn" ;
+    :hasRequirement :req_BRN-01,
+        :req_BRN-02,
+        :req_BRN-03,
+        :req_BRN-D1 ;
+    :name "BRIN Talenta Riset dan Inovasi" ;
+    :period 2026 ;
+    :providedBy :prov_brin .
+
+:sch_cendekia_baznas a :Scholarship ;
+    :bondedService false ;
+    :fundingSource "zakat" ;
+    :hasRequirement :req_BCB-01,
+        :req_BCB-02,
+        :req_BCB-03,
+        :req_BCB-D1 ;
+    :name "Beasiswa Cendekia BAZNAS" ;
+    :period 2026 ;
+    :providedBy :prov_baznas .
+
+:sch_djarum_plus a :Scholarship ;
+    :bondedService false ;
+    :fundingSource "swasta" ;
+    :hasRequirement :req_DBP-01,
+        :req_DBP-02,
+        :req_DBP-03,
+        :req_DBP-04,
+        :req_DBP-05 ;
+    :name "Djarum Beasiswa Plus" ;
+    :period 2026 ;
+    :providedBy :prov_djarum_foundation .
+
+:sch_ikoma_ukt a :Scholarship ;
+    :bondedService false ;
+    :fundingSource "internal" ;
+    :hasRequirement :req_IKM-01,
+        :req_IKM-02,
+        :req_IKM-D1 ;
+    :name "Bantuan UKT IKOMA ITS" ;
+    :period 2026 ;
+    :providedBy :prov_ikoma_its .
+
+:sch_jurgen_dormann a :Scholarship ;
+    :bondedService false ;
+    :fundingSource "yayasan" ;
+    :hasRequirement :req_JDF-01,
+        :req_JDF-02,
+        :req_JDF-03,
+        :req_JDF-04,
+        :req_JDF-D1 ;
+    :name "Beasiswa Jürgen Dormann" ;
+    :period 2026 ;
+    :providedBy :prov_abb_jdf .
+
+:sch_kipk_living_cost a :Scholarship ;
+    :bondedService false ;
+    :fundingSource "internal" ;
+    :hasRequirement :req_KLC-01,
+        :req_KLC-02,
+        :req_KLC-03,
+        :req_KLC-04,
+        :req_KLC-D1 ;
+    :name "KIP-K Skema 2 Living Cost (IKOMA/LPDA ITS)" ;
+    :period 2026 ;
+    :providedBy :prov_ikoma_its .
+
+:sch_kjmu a :Scholarship ;
+    :bondedService false ;
+    :fundingSource "apbd" ;
+    :hasRequirement :req_KJM-01,
+        :req_KJM-02,
+        :req_KJM-03,
+        :req_KJM-04,
+        :req_KJM-05,
+        :req_KJM-06 ;
+    :name "Kartu Jakarta Mahasiswa Unggul (KJMU)" ;
+    :period 2026 ;
+    :providedBy :prov_pemprov_dki .
+
+:sch_pemuda_tangguh a :Scholarship ;
+    :bondedService false ;
+    :exclusiveWith :sch_kip_kuliah ;
+    :fundingSource "apbd" ;
+    :hasRequirement :req_PTS-01,
+        :req_PTS-02,
+        :req_PTS-03,
+        :req_PTS-D1 ;
+    :name "Beasiswa Pemuda Tangguh Surabaya" ;
+    :period 2026 ;
+    :providedBy :prov_pemkot_surabaya .
+
+:sch_synergy a :Scholarship ;
+    :bondedService true ;
+    :fundingSource "swasta" ;
+    :hasRequirement :req_SYN-01,
+        :req_SYN-02,
+        :req_SYN-03,
+        :req_SYN-D1 ;
+    :name "Beasiswa Synergy Engineering" ;
+    :period 2026 ;
+    :providedBy :prov_synergy .
+
+:sch_tuntas_kaltim a :Scholarship ;
+    :bondedService false ;
+    :fundingSource "apbd" ;
+    :hasRequirement :req_TKT-01,
+        :req_TKT-02,
+        :req_TKT-03,
+        :req_TKT-04 ;
+    :name "Beasiswa Kaltim Tuntas" ;
+    :period 2026 ;
+    :providedBy :prov_pemprov_kaltim .
+
+:sch_tuntas_kutim a :Scholarship ;
+    :bondedService false ;
+    :fundingSource "apbd" ;
+    :hasRequirement :req_TKU-01,
+        :req_TKU-02,
+        :req_TKU-03 ;
+    :name "Beasiswa Tuntas Kutai Timur" ;
+    :period 2026 ;
+    :providedBy :prov_pemkab_kutim .
+
+:sch_zte a :Scholarship ;
+    :bondedService false ;
+    :fundingSource "swasta" ;
+    :hasRequirement :req_ZTE-01,
+        :req_ZTE-02,
+        :req_ZTE-03,
+        :req_ZTE-04,
+        :req_ZTE-D1 ;
+    :name "Beasiswa ZTE Indonesia" ;
+    :period 2026 ;
+    :providedBy :prov_zte .
+
+:semester a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Student ;
+    rdfs:range xsd:integer .
+
+:studiesIn a owl:ObjectProperty ;
+    rdfs:domain :Student ;
+    rdfs:range :AcademicUnit .
+
+:text a owl:DatatypeProperty ;
+    rdfs:domain :Requirement ;
+    rdfs:range xsd:string .
+
+:url a owl:DatatypeProperty ;
+    rdfs:domain :Source ;
+    rdfs:range xsd:anyURI .
+
+:value a owl:DatatypeProperty ;
+    rdfs:domain :AtomicRequirement ;
+    rdfs:range xsd:string .
+
+:Country a owl:Class ;
+    rdfs:subClassOf :Region .
+
+:Institution a owl:Class ;
+    rdfs:subClassOf :AcademicUnit .
+
+:NewsSource a owl:Class ;
+    rdfs:subClassOf :Source .
+
+:OfficialITSSource a owl:Class ;
+    rdfs:subClassOf :Source .
+
+:StudyProgram a owl:Class ;
+    rdfs:subClassOf :AcademicUnit .
+
+:attr_aktif_organisasi a :Attribute ;
+    :name "Aktif organisasi" .
+
+:attr_ielts a :Attribute ;
+    :name "IELTS" .
+
+:attr_ips a :Attribute ;
+    :name "IPS semester terakhir" .
+
+:attr_nilai_terendah a :Attribute ;
+    :name "Nilai huruf terendah" .
+
+:attr_pemegang_kip_kks a :Attribute ;
+    :name "Pemegang KIP/KKS" .
+
+:attr_prestasi_non_akademik a :Attribute ;
+    :name "Prestasi non-akademik tertinggi" .
+
+:attr_sertifikat_akademik a :Attribute ;
+    :name "Sertifikat prestasi akademik" .
+
+:attr_skem a :Attribute ;
+    :name "Skor SKEM" .
+
+:attr_skema_kipk a :Attribute ;
+    :name "Skema KIP-K" .
+
+:attr_sks a :Attribute ;
+    :name "SKS lulus" .
+
+:attr_status_menikah a :Attribute ;
+    :name "Status pernikahan" .
+
+:attr_tidak_mampu_bayar_ukt a :Attribute ;
+    :name "Tidak mampu bayar UKT" .
+
+:attr_toefl_cbt a :Attribute ;
+    :name "TOEFL CBT" .
+
+:attr_toefl_ibt a :Attribute ;
+    :name "TOEFL iBT" .
+
+:attr_toefl_itp a :Attribute ;
+    :name "TOEFL ITP" .
+
+:bondedService a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:domain :Scholarship ;
+    rdfs:range xsd:boolean .
+
+:isEligibleFor a owl:ObjectProperty ;
+    rdfs:domain :Student ;
+    rdfs:range :Scholarship .
+
+:isNotEligibleFor a owl:ObjectProperty ;
+    rdfs:domain :Student ;
+    rdfs:range :Scholarship .
+
+:isUndecidedFor a owl:ObjectProperty ;
+    rdfs:domain :Student ;
+    rdfs:range :Scholarship .
+
+:onAttribute a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :AtomicRequirement ;
+    rdfs:range :Attribute .
+
+:place_fisika a :Department ;
+    :name "Fisika" ;
+    :partOf :place_fsad .
+
+:place_fsad a :Faculty ;
+    :name "Fakultas Sains dan Analitika Data" ;
+    :partOf :place_its .
+
+:place_kab_kutai_timur a :RegencyCity ;
+    :name "Kabupaten Kutai Timur" ;
+    :partOf :place_kalimantan_timur .
+
+:place_kota_surabaya a :RegencyCity ;
+    :name "Kota Surabaya" ;
+    :partOf :place_jawa_timur .
+
+:place_sistem_informasi a :Department ;
+    :name "Sistem Informasi" ;
+    :partOf :place_fteic .
+
+:place_teknik_elektro_otomasi a :Department ;
+    :name "Teknik Elektro Otomasi" ;
+    :partOf :place_fv .
+
+:place_teknik_fisika a :Department ;
+    :name "Teknik Fisika" ;
+    :partOf :place_ftirs .
+
+:place_teknik_instrumentasi a :Department ;
+    :name "Teknik Instrumentasi" ;
+    :partOf :place_fv .
+
+:place_teknik_kimia a :Department ;
+    :name "Teknik Kimia" ;
+    :partOf :place_ftirs .
+
+:place_teknik_kimia_industri a :Department ;
+    :name "Teknik Kimia Industri" ;
+    :partOf :place_fv .
+
+:place_teknik_mesin a :Department ;
+    :name "Teknik Mesin" ;
+    :partOf :place_ftirs .
+
+:place_teknik_telekomunikasi a :StudyProgram ;
+    :name "Teknik Telekomunikasi" ;
+    :partOf :place_teknik_elektro .
+
+:prov_abb_jdf a :Foundation ;
+    :name "ABB Jürgen Dormann Foundation" .
+
+:prov_baznas a :StateInstitution ;
+    :name "BAZNAS RI" .
+
+:prov_bca a :PrivateIndustry ;
+    :name "PT Bank Central Asia Tbk" .
+
+:prov_brin a :CentralGovernment ;
+    :name "Badan Riset dan Inovasi Nasional" .
+
+:prov_djarum_foundation a :PrivateIndustry ;
+    :name "Djarum Foundation" .
+
+:prov_erlangga a :PrivateIndustry ;
+    :name "Erlangga" .
+
+:prov_kemdiktisaintek a :CentralGovernment ;
+    :name "Kemendiktisaintek" .
+
+:prov_pemkab_kutim a :RegionalGovernment ;
+    :name "Pemerintah Kabupaten Kutai Timur" .
+
+:prov_pemkot_surabaya a :RegionalGovernment ;
+    :name "Pemerintah Kota Surabaya" .
+
+:prov_pemprov_dki a :RegionalGovernment ;
+    :name "Pemerintah Provinsi DKI Jakarta" .
+
+:prov_pemprov_kaltim a :RegionalGovernment ;
+    :name "Pemerintah Provinsi Kalimantan Timur" .
+
+:prov_synergy a :PrivateIndustry ;
+    :name "PT Synergy Engineering" .
+
+:prov_zte a :PrivateIndustry ;
+    :name "PT ZTE Indonesia" .
+
+:req_BCA-01 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_wni ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Warga negara Indonesia" ;
+    :value "true" .
+
+:req_BCA-02 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_status_menikah ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Belum menikah" ;
+    :value "belum" .
+
+:req_BCA-03 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_usia ;
+    :operator "le" ;
+    :parameter "2025-12-31" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Masih berusia 21 tahun per 31 Desember 2025" ;
+    :value "21" .
+
+:req_BCA-04 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_jenjang ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Mahasiswa S1 non-vokasi" ;
+    :value "s1" .
+
+:req_BCA-05 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_jenis_pt ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Kuliah di perguruan tinggi negeri" ;
+    :value "ptn" .
+
+:req_BCA-06 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_semester ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Sedang menempuh semester 3" ;
+    :value "3" .
+
+:req_BCA-07 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_beasiswa_aktif ;
+    :operator "kosong" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak sedang menerima beasiswa lain" .
+
+:req_BCA-08 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_status_bekerja ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak bekerja penuh waktu dan tidak terikat ikatan dinas" ;
+    :value "false" .
+
+:req_BCA-09 a :AcademicRequirement ;
+    :branch "finansial" ;
+    :kind "wajib" ;
+    :onAttribute :attr_ipk ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Kategori Bantuan Finansial: IPK minimal 3,00" ;
+    :value "3.00" .
+
+:req_BCA-10 a :EconomicRequirement ;
+    :branch "finansial" ;
+    :kind "wajib" ;
+    :onAttribute :attr_memiliki_sktm ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Kategori Bantuan Finansial: SKTM atau rekomendasi kampus" ;
+    :value "true" .
+
+:req_BCA-11 a :AcademicRequirement ;
+    :branch "akademik" ;
+    :kind "wajib" ;
+    :onAttribute :attr_ipk ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Kategori Prestasi Akademis: IPK minimal 3,25" ;
+    :value "3.25" .
+
+:req_BCA-12 a :AcademicRequirement ;
+    :branch "akademik" ;
+    :kind "wajib" ;
+    :onAttribute :attr_sertifikat_akademik ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Kategori Prestasi Akademis: sertifikat prestasi akademik" ;
+    :value "true" .
+
+:req_BCA-13 a :AcademicRequirement ;
+    :branch "non_akademik" ;
+    :kind "wajib" ;
+    :onAttribute :attr_prestasi_non_akademik ;
+    :operator "ge" ;
+    :parameter "tingkat_prestasi" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Kategori Prestasi Non Akademis: prestasi minimal tingkat provinsi" ;
+    :value "provinsi" .
+
+:req_BCA-D1 a :DocumentRequirement ;
+    :kind "dokumen" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Komitmen penuh program pengembangan satu tahun; video 30 detik untuk kategori non-akademis" .
+
+:req_BCA-KAT a :DisjunctiveRequirement ;
+    :hasAlternative :req_BCA-09,
+        :req_BCA-10,
+        :req_BCA-11,
+        :req_BCA-12,
+        :req_BCA-13 ;
+    :kind "wajib" .
+
+:req_BCB-01 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_semester ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Sedang menempuh semester 5 saat mendaftar" ;
+    :value "5" .
+
+:req_BCB-02 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_ipk ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "IPK minimal 3,00" ;
+    :value "3.00" .
+
+:req_BCB-03 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_beasiswa_aktif ;
+    :operator "kosong" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak sedang menerima beasiswa lain" .
+
+:req_BCB-D1 a :DocumentRequirement ;
+    :kind "dokumen" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "KTP; KK; transkrip; surat pernyataan; rekomendasi pengurus masjid/tokoh; esai" .
+
+:req_BIR-01 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_jenjang ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Mahasiswa aktif S1 ITS" ;
+    :value "s1" .
+
+:req_BIR-02 a :AcademicRequirement ;
+    :kind "prioritas" ;
+    :onAttribute :attr_semester ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Diutamakan mahasiswa semester 4" ;
+    :value "4" .
+
+:req_BIR-03 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_sks ;
+    :operator "gt" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Telah menyelesaikan lebih dari 40 SKS" ;
+    :value "40" .
+
+:req_BIR-04 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_ipk ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "IPK minimal 3,00" ;
+    :value "3.00" .
+
+:req_BIR-05 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_usia ;
+    :operator "le" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Usia maksimal 23 tahun" ;
+    :value "23" .
+
+:req_BIR-06 a :EconomicRequirement ;
+    :kind "prioritas" ;
+    :onAttribute :attr_memiliki_sktm ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Diutamakan berasal dari keluarga prasejahtera (SKTM)" ;
+    :value "true" .
+
+:req_BIR-07 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_beasiswa_aktif ;
+    :operator "kosong" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak sedang menerima beasiswa lain" .
+
+:req_BIR-D1 a :DocumentRequirement ;
+    :kind "dokumen" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Bersedia aktif di GenBI; motivation letter dan resume; surat rekomendasi satu tokoh" .
+
+:req_BIU-01 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_jenjang ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Mahasiswa aktif S1 ITS" ;
+    :value "s1" .
+
+:req_BIU-02 a :AcademicRequirement ;
+    :kind "prioritas" ;
+    :onAttribute :attr_semester ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Diutamakan mahasiswa semester 4" ;
+    :value "4" .
+
+:req_BIU-03 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_ipk ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "IPK minimal 3,50" ;
+    :value "3.50" .
+
+:req_BIU-04 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_usia ;
+    :operator "le" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Usia maksimal 23 tahun" ;
+    :value "23" .
+
+:req_BIU-05 a :AcademicRequirement ;
+    :branch "itp" ;
+    :kind "wajib" ;
+    :onAttribute :attr_toefl_itp ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "TOEFL minimal 500 (atau setara)" ;
+    :value "500" .
+
+:req_BIU-06 a :AcademicRequirement ;
+    :branch "ibt" ;
+    :kind "wajib" ;
+    :onAttribute :attr_toefl_ibt ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "atau TOEFL iBT minimal 61" ;
+    :value "61" .
+
+:req_BIU-07 a :AcademicRequirement ;
+    :branch "cbt" ;
+    :kind "wajib" ;
+    :onAttribute :attr_toefl_cbt ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "atau TOEFL CBT minimal 173" ;
+    :value "173" .
+
+:req_BIU-08 a :AcademicRequirement ;
+    :branch "ielts" ;
+    :kind "wajib" ;
+    :onAttribute :attr_ielts ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "atau IELTS minimal 6,0" ;
+    :value "6.0" .
+
+:req_BIU-09 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_beasiswa_aktif ;
+    :operator "kosong" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak sedang menerima beasiswa lain" .
+
+:req_BIU-D1 a :DocumentRequirement ;
+    :kind "dokumen" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Motivation letter dan rencana karier berbahasa Inggris; dua surat rekomendasi" .
+
+:req_BIU-ENG a :DisjunctiveRequirement ;
+    :hasAlternative :req_BIU-05,
+        :req_BIU-06,
+        :req_BIU-07,
+        :req_BIU-08 ;
+    :kind "wajib" .
+
+:req_BRN-01 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_ipk ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "IPK minimal 3,00" ;
+    :value "3.00" .
+
+:req_BRN-02 a :EconomicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_penghasilan_ortu ;
+    :operator "le" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Penghasilan keluarga maksimal Rp5.000.000 per bulan" ;
+    :value "5000000" .
+
+:req_BRN-03 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_beasiswa_aktif ;
+    :operator "kosong" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak menerima beasiswa atau pendanaan lain" .
+
+:req_BRN-D1 a :DocumentRequirement ;
+    :kind "dokumen" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Proposal riset; kesediaan pembimbing unit BRIN; rekomendasi dekan/wakil dekan" .
+
+:req_DBP-01 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_jenjang ;
+    :operator "dalam" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01,
+        :src_S02 ;
+    :text "Mahasiswa aktif S1/D4" ;
+    :value "s1|d4" .
+
+:req_DBP-02 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_semester ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01,
+        :src_S02 ;
+    :text "Sedang menempuh semester IV" ;
+    :value "4" .
+
+:req_DBP-03 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_ipk ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01,
+        :src_S02 ;
+    :text "IPK minimal 3,00 pada semester III dan dipertahankan hingga akhir semester IV" ;
+    :value "3.00" .
+
+:req_DBP-04 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_aktif_organisasi ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01,
+        :src_S02 ;
+    :text "Aktif berorganisasi di dalam atau di luar kampus" ;
+    :value "true" .
+
+:req_DBP-05 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_beasiswa_aktif ;
+    :operator "kosong" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak sedang menerima beasiswa dari pihak lain" .
+
+:req_ERL-01 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_semester ;
+    :operator "antara" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Mahasiswa aktif ITS semester 3 sampai 10" ;
+    :value "3|10" .
+
+:req_ERL-02 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_ipk ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "IPK minimal 3,00" ;
+    :value "3.00" .
+
+:req_ERL-03 a :EconomicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_penghasilan_ortu ;
+    :operator "le" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Penghasilan gabungan orang tua maksimal Rp4.500.000 per bulan" ;
+    :value "4500000" .
+
+:req_ERL-04 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_status_bekerja ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak bekerja dan tidak terikat ikatan dinas" ;
+    :value "false" .
+
+:req_ERL-05 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_beasiswa_aktif ;
+    :operator "kosong" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak sedang menerima beasiswa lain" .
+
+:req_IKM-01 a :EconomicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_tidak_mampu_bayar_ukt ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Benar-benar tidak mampu membayar UKT" ;
+    :value "true" .
+
+:req_IKM-02 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_beasiswa_aktif ;
+    :operator "kosong" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak menerima beasiswa atau bantuan lain" .
+
+:req_IKM-D1 a :DocumentRequirement ;
+    :kind "dokumen" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Menandatangani SPTJM" .
+
+:req_JDF-01 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_semester ;
+    :operator "antara" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Mahasiswa ITS tahun kedua" ;
+    :value "3|4" .
+
+:req_JDF-02 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_departemen ;
+    :operator "dalam" ;
+    :period 2026 ;
+    :refersTo :place_fisika,
+        :place_teknik_elektro,
+        :place_teknik_mesin ;
+    :sourcedFrom :src_S01 ;
+    :text "Departemen Teknik Elektro / Teknik Mesin / Fisika" ;
+    :value "teknik_elektro|teknik_mesin|fisika" .
+
+:req_JDF-03 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_ipk ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "IPK minimal 3,40" ;
+    :value "3.40" .
+
+:req_JDF-04 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_beasiswa_aktif ;
+    :operator "kosong" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak sedang menerima beasiswa lain" .
+
+:req_JDF-D1 a :DocumentRequirement ;
+    :kind "dokumen" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Motivation letter; rekomendasi dekan/wakil dekan; slip gaji orang tua 3 bulan" .
+
+:req_KIP-01 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_semester ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Pendaftar adalah mahasiswa baru" ;
+    :value "1" .
+
+:req_KIP-02 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_tahun_lulus_sma ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Lulus SMA tahun berjalan atau paling lama 2 tahun sebelumnya" ;
+    :value "2024" .
+
+:req_KIP-03 a :EconomicRequirement ;
+    :branch "sktm" ;
+    :kind "wajib" ;
+    :onAttribute :attr_memiliki_sktm ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Keterbatasan ekonomi dibuktikan (SKTM)" ;
+    :value "true" .
+
+:req_KIP-04 a :EconomicRequirement ;
+    :branch "kip_kks" ;
+    :kind "wajib" ;
+    :onAttribute :attr_pemegang_kip_kks ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "atau pemegang KIP / Kartu Keluarga Sejahtera" ;
+    :value "true" .
+
+:req_KIP-05 a :EconomicRequirement ;
+    :branch "dtks" ;
+    :kind "wajib" ;
+    :onAttribute :attr_terdaftar_dtks ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "atau terdaftar di DTKS" ;
+    :value "true" .
+
+:req_KIP-EKO a :DisjunctiveRequirement ;
+    :hasAlternative :req_KIP-03,
+        :req_KIP-04,
+        :req_KIP-05 ;
+    :kind "wajib" .
+
+:req_KJM-01 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_domisili ;
+    :operator "dalam" ;
+    :period 2026 ;
+    :refersTo :place_dki_jakarta ;
+    :sourcedFrom :src_S01 ;
+    :text "Berdomisili di DKI Jakarta (KTP dan KK DKI)" ;
+    :value "dki_jakarta" .
+
+:req_KJM-02 a :EconomicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_terdaftar_dtks ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Terdaftar di DTKS atau DTKS daerah" ;
+    :value "true" .
+
+:req_KJM-03 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_beasiswa_aktif ;
+    :operator "tanpa_sumber_dana" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak menerima bantuan pendidikan lain dari APBN/APBD" ;
+    :value "apbn|apbd" .
+
+:req_KJM-04 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_tahun_lulus_sma ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Lulus SMA paling lama 3 tahun sebelumnya" ;
+    :value "2023" .
+
+:req_KJM-05 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_semester ;
+    :operator "le" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Mahasiswa on-going maksimal semester 4" ;
+    :value "4" .
+
+:req_KJM-06 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_jenis_pt ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Diterima di PTN jalur reguler" ;
+    :value "ptn" .
+
+:req_KLC-01 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_beasiswa_aktif ;
+    :operator "memuat" ;
+    :period 2026 ;
+    :refersTo :sch_kip_kuliah ;
+    :sourcedFrom :src_S01 ;
+    :text "Penerima aktif KIP-Kuliah" ;
+    :value "kip_kuliah" .
+
+:req_KLC-02 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_skema_kipk ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "KIP-Kuliah Skema 2" ;
+    :value "2" .
+
+:req_KLC-03 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_ips ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "IPS semester minimal 3" ;
+    :value "3.00" .
+
+:req_KLC-04 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_skem ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Skor SKEM minimal 2,5" ;
+    :value "2.5" .
+
+:req_KLC-D1 a :DocumentRequirement ;
+    :kind "dokumen" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Unggah kontrak kinerja KIP-K tiap semester via myITS StudentConnect" .
+
+:req_PTS-01 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_domisili ;
+    :operator "dalam" ;
+    :period 2026 ;
+    :refersTo :place_kota_surabaya ;
+    :sourcedFrom :src_S01 ;
+    :text "Memiliki KTP Surabaya" ;
+    :value "kota_surabaya" .
+
+:req_PTS-02 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_jenis_pt ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Mahasiswa PTN" ;
+    :value "ptn" .
+
+:req_PTS-03 a :EconomicRequirement ;
+    :kind "prioritas" ;
+    :onAttribute :attr_terdaftar_dtks ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Diutamakan mahasiswa dengan keterbatasan ekonomi" ;
+    :value "true" .
+
+:req_PTS-D1 a :DocumentRequirement ;
+    :kind "dokumen" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Surat pernyataan tidak menerima beasiswa sejenis termasuk KIP dan PIP; transkrip dan KRS" .
+
+:req_SYN-01 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_departemen ;
+    :operator "dalam" ;
+    :period 2026 ;
+    :refersTo :place_teknik_elektro,
+        :place_teknik_elektro_otomasi,
+        :place_teknik_fisika,
+        :place_teknik_instrumentasi,
+        :place_teknik_kimia,
+        :place_teknik_kimia_industri ;
+    :sourcedFrom :src_S01 ;
+    :text "Departemen Teknik Kimia Industri / Teknik Instrumentasi / Teknik Fisika / Teknik Elektro / Teknik Elektro Otomasi / Teknik Kimia" ;
+    :value "teknik_kimia_industri|teknik_instrumentasi|teknik_fisika|teknik_elektro|teknik_elektro_otomasi|teknik_kimia" .
+
+:req_SYN-02 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_ipk ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "IPK minimal 3,00 (transkrip semester 1-4)" ;
+    :value "3.00" .
+
+:req_SYN-03 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_beasiswa_aktif ;
+    :operator "kosong" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak sedang menerima beasiswa lain" .
+
+:req_SYN-D1 a :DocumentRequirement ;
+    :kind "dokumen" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Video rencana 5 tahun; registrasi myITS StudentConnect; ikatan dinas 2 tahun setelah lulus" .
+
+:req_TKT-01 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_wni ;
+    :operator "eq" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Warga negara Indonesia" ;
+    :value "true" .
+
+:req_TKT-02 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_domisili ;
+    :operator "dalam" ;
+    :period 2026 ;
+    :refersTo :place_kalimantan_timur ;
+    :sourcedFrom :src_S01 ;
+    :text "Berdomisili di Kalimantan Timur (KTP dan KK)" ;
+    :value "kalimantan_timur" .
+
+:req_TKT-03 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_ipk ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "IPK minimal 3,00" ;
+    :value "3.00" .
+
+:req_TKT-04 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_beasiswa_aktif ;
+    :operator "kosong" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak sedang menerima beasiswa lain" .
+
+:req_TKU-01 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_domisili ;
+    :operator "dalam" ;
+    :period 2026 ;
+    :refersTo :place_kab_kutai_timur ;
+    :sourcedFrom :src_S01 ;
+    :text "Berasal dari Kabupaten Kutai Timur (KTP dan KK)" ;
+    :value "kab_kutai_timur" .
+
+:req_TKU-02 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_ipk ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "IPK minimal 3,00" ;
+    :value "3.00" .
+
+:req_TKU-03 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_beasiswa_aktif ;
+    :operator "kosong" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak sedang menerima beasiswa lain" .
+
+:req_ZTE-01 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_departemen ;
+    :operator "dalam" ;
+    :period 2026 ;
+    :refersTo :place_sistem_informasi,
+        :place_teknik_elektro,
+        :place_teknik_telekomunikasi ;
+    :sourcedFrom :src_S01 ;
+    :text "Mahasiswa Teknik Telekomunikasi / Teknik Elektro / Sistem Informasi" ;
+    :value "teknik_telekomunikasi|teknik_elektro|sistem_informasi" .
+
+:req_ZTE-02 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_ipk ;
+    :operator "ge" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "IPK minimal 3,25" ;
+    :value "3.25" .
+
+:req_ZTE-03 a :AcademicRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_nilai_terendah ;
+    :operator "ge" ;
+    :parameter "nilai_huruf" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak ada nilai di bawah B" ;
+    :value "b" .
+
+:req_ZTE-04 a :AdministrativeRequirement ;
+    :kind "wajib" ;
+    :onAttribute :attr_beasiswa_aktif ;
+    :operator "kosong" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak sedang menerima beasiswa lain" .
+
+:req_ZTE-D1 a :DocumentRequirement ;
+    :kind "dokumen" ;
+    :period 2026 ;
+    :sourcedFrom :src_S01 ;
+    :text "Tidak mengambil cuti akademik selama menerima beasiswa" .
+
+:sourcedFrom a owl:ObjectProperty ;
+    rdfs:domain :Requirement ;
+    rdfs:range :Source .
+
+:Foundation a owl:Class ;
+    rdfs:subClassOf :Provider .
+
+:ITSInternal a owl:Class ;
+    rdfs:subClassOf :Provider .
+
+:attr_penghasilan_ortu a :Attribute ;
+    :name "Penghasilan orang tua (Rp/bulan)" .
+
+:attr_status_bekerja a :Attribute ;
+    :name "Bekerja/terikat dinas" .
+
+:attr_tahun_lulus_sma a :Attribute ;
+    :name "Tahun lulus SMA" .
+
+:attr_wni a :Attribute ;
+    :name "Warga negara Indonesia" .
+
+:hasAlternative a owl:ObjectProperty ;
+    rdfs:domain :DisjunctiveRequirement ;
+    rdfs:range :AtomicRequirement .
+
+:hasRequirement a owl:ObjectProperty ;
+    rdfs:domain :Scholarship ;
+    rdfs:range :Requirement ;
+    rdfs:subPropertyOf :involvesRequirement .
+
+:prov_bank_indonesia a :StateInstitution ;
+    :name "Bank Indonesia" .
+
+:prov_ikoma_its a :ITSInternal ;
+    :name "IKOMA / LPDA ITS" .
+
+:providedBy a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :Scholarship ;
+    rdfs:range :Provider .
+
+:sch_kip_kuliah a :Scholarship ;
+    :bondedService false ;
+    :fundingSource "apbn" ;
+    :hasRequirement :req_KIP-01,
+        :req_KIP-02,
+        :req_KIP-EKO ;
+    :name "KIP Kuliah" ;
+    :period 2026 ;
+    :providedBy :prov_kemdiktisaintek .
+
+:CentralGovernment a owl:Class ;
+    rdfs:subClassOf :Provider .
+
+:Province a owl:Class ;
+    rdfs:subClassOf :Region .
+
+:StateInstitution a owl:Class ;
+    rdfs:comment "Lembaga negara non-kementerian, mis. Bank Indonesia, BAZNAS."@id ;
+    rdfs:subClassOf :Provider .
+
+:attr_departemen a :Attribute ;
+    :name "Departemen/prodi" .
+
+:attr_jenis_pt a :Attribute ;
+    :name "Jenis perguruan tinggi" .
+
+:attr_memiliki_sktm a :Attribute ;
+    :name "Memiliki SKTM" .
+
+:attr_terdaftar_dtks a :Attribute ;
+    :name "Terdaftar DTKS/DTSEN" .
+
+:attr_usia a :Attribute ;
+    :name "Usia" .
+
+:place_dki_jakarta a :Province ;
+    :name "Provinsi DKI Jakarta" ;
+    :partOf :place_indonesia .
+
+:place_ftirs a :Faculty ;
+    :name "Fakultas Teknologi Industri dan Rekayasa Sistem" ;
+    :partOf :place_its .
+
+:place_fv a :Faculty ;
+    :name "Fakultas Vokasi" ;
+    :partOf :place_its .
+
+:place_indonesia a :Country ;
+    :name "Indonesia" .
+
+:place_jawa_timur a :Province ;
+    :name "Provinsi Jawa Timur" ;
+    :partOf :place_indonesia .
+
+:refersTo a owl:ObjectProperty ;
+    rdfs:domain :Requirement .
+
+:Faculty a owl:Class ;
+    rdfs:subClassOf :AcademicUnit .
+
+:Place a owl:Class .
+
+:attr_domisili a :Attribute ;
+    :name "Domisili (kab/kota KTP)" .
+
+:attr_jenjang a :Attribute ;
+    :name "Jenjang" .
+
+:place_fteic a :Faculty ;
+    :name "Fakultas Teknologi Elektro dan Informatika Cerdas" ;
+    :partOf :place_its .
+
+:place_its a :Institution ;
+    :name "Institut Teknologi Sepuluh Nopember" .
+
+:place_kalimantan_timur a :Province ;
+    :name "Provinsi Kalimantan Timur" ;
+    :partOf :place_indonesia .
+
+:place_teknik_elektro a :Department ;
+    :name "Teknik Elektro" ;
+    :partOf :place_fteic .
+
+:src_S02 a :NewsSource ;
+    :accessDate "2026-12-07T00:00:00"^^xsd:dateTime ;
+    :name "Djarum Beasiswa Plus 2026/2027 Resmi Dibuka" ;
+    :url "https://www.kompas.tv/pendidikan/661858/djarum-beasiswa-plus-2026-2027-resmi-dibuka-cek-syarat-dan-jadwal-pendaftarannya"^^xsd:anyURI .
+
+:DisjunctiveRequirement a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+            owl:onClass :AtomicRequirement ;
+            owl:onProperty :hasAlternative ],
+        :Requirement .
+
+:Region a owl:Class ;
+    rdfs:subClassOf :Place ;
+    owl:disjointWith :AcademicUnit .
+
+:involvesRequirement a owl:ObjectProperty ;
+    rdfs:comment "Syarat yang terlibat, langsung atau sebagai alternatif dalam syarat disjungtif."@id ;
+    rdfs:domain :Scholarship ;
+    rdfs:range :Requirement ;
+    owl:propertyChainAxiom ( :hasRequirement :hasAlternative ) .
+
+:PrivateIndustry a owl:Class ;
+    rdfs:subClassOf :Provider .
+
+:RegionalGovernment a owl:Class ;
+    rdfs:subClassOf :Provider .
+
+:Source a owl:Class .
+
+:AcademicUnit a owl:Class ;
+    rdfs:subClassOf :Place .
+
+:Provider a owl:Class .
+
+:RegencyCity a owl:Class ;
+    rdfs:subClassOf :Region .
+
+:attr_semester a :Attribute ;
+    :name "Semester" .
+
+:Requirement a owl:Class .
+
+:AtomicRequirement a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :sourcedFrom ;
+            owl:someValuesFrom :Source ],
+        [ a owl:Restriction ;
+            owl:onProperty :onAttribute ;
+            owl:someValuesFrom :Attribute ],
+        :Requirement .
+
+:Department a owl:Class ;
+    rdfs:subClassOf :AcademicUnit .
+
+:DocumentRequirement a owl:Class ;
+    rdfs:comment "Dokumen/komitmen; ditampilkan sebagai checklist, tidak dievaluasi otomatis."@id ;
+    rdfs:subClassOf :Requirement .
+
+:EconomicRequirement a owl:Class ;
+    rdfs:subClassOf :AtomicRequirement .
+
+:Student a owl:Class ;
+    rdfs:comment "Profil mahasiswa; tidak disimpan, hanya hidup per permintaan."@id .
+
+:attr_ipk a :Attribute ;
+    :name "IPK" .
+
+:attr_beasiswa_aktif a :Attribute ;
+    :name "Beasiswa yang sedang diterima" .
+
+:Attribute a owl:Class ;
+    rdfs:comment "Kosakata atribut mahasiswa yang diperiksa syarat (ipk, semester, ...)."@id .
+
+:AcademicRequirement a owl:Class ;
+    rdfs:subClassOf :AtomicRequirement .
+
+:Scholarship a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass :Provider ;
+            owl:onProperty :providedBy ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onProperty :hasRequirement ;
+            owl:someValuesFrom :Requirement ] .
+
+:AdministrativeRequirement a owl:Class ;
+    rdfs:subClassOf :AtomicRequirement .
+
+:src_S01 a :OfficialITSSource ;
+    :accessDate "2026-12-07T00:00:00"^^xsd:dateTime ;
+    :name "Buku Saku Beasiswa ITS" ;
+    :url "https://www.its.ac.id/telektro/wp-content/uploads/sites/27/2026/11/Buku-Saku-Beasiswa-ITS.pdf"^^xsd:anyURI .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :CentralGovernment :RegionalGovernment :PrivateIndustry :Foundation :ITSInternal :StateInstitution ) .
+
+[] a owl:AllDisjointProperties ;
+    owl:members ( :isEligibleFor :isNotEligibleFor :isUndecidedFor ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :AtomicRequirement :DisjunctiveRequirement :DocumentRequirement ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :AcademicRequirement :AdministrativeRequirement :EconomicRequirement ) .
+
